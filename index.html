@@ -1,1052 +1,1729 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name='keywords' content="Phylixius, portfolio, roblox, programmer">
-    <meta name='description'
-        content="Phylixius's portfolio: Full-stack webdevelopment, Full-stack software development, Full-stack game development, Cybersecurity, and System- and Network Administration">
-    <meta name='subject'
-        content="Phylixius's portfolio: Full-stack webdevelopment, Full-stack software development, Full-stack game development, Cybersecurity, and System- and Network Administration">
-    <meta name='copyright' content='Phylixius'>
-    <meta name='language' content='en'>
-    <meta name='abstract'
-        content="Phylixius's portfolio: Full-stack webdevelopment, Full-stack software development, Full-stack game development, Cybersecurity, and System- and Network Administration">
-    <meta name='topic' content='Programming, Cybersecurity, Web Development, system and network administration'>
-    <meta name='summary'
-        content="Phylixius's portfolio: Full-stack webdevelopment, Full-stack software development, Full-stack game development, Cybersecurity, and System- and Network Administration">
-    <meta name='designer' content='Phylixius'>
-    <meta name='owner' content='Phylixius'>
-    <meta name='url' content='http://appel-man.github.io/Portfolio'>
-    <meta name='identifier-URL' content='http://appel-man.github.io/Portfolio'>
-    <meta name='og:title' content='Phylixius - Portfolio'>
-    <meta name='og:type' content='website'>
-    <meta name='og:url' content='http://appel-man.github.io/Portfolio'>
-    <meta name='og:image' content='http://appel-man.github.io/Portfolio/Avatar.webp'>
-    <meta name='og:site_name' content='Phylixius - Portfolio'>
-    <meta name='og:description'
-        content="Phylixius's portfolio: Full-stack webdevelopment, Full-stack software development, Full-stack game development, Cybersecurity, and System- and Network Administration">
-    <title>Phylixius - Portfolio</title>
-    <link rel=" icon" type="image/x-icon" href="./favicon.ico">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Phylixius - Portfolio</title>
+<meta name="description" content="Phylixius, IT Generalist. Polyglot Programming, CyberSecurity &amp; Ethical Hacking, System and Network Administration, Media Production.">
+<meta name="theme-color" content="#1b120b">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Phylixius - Portfolio">
+<meta property="og:description" content="IT Generalist. Polyglot Programming, CyberSecurity &amp; Ethical Hacking, System and Network Administration, Media Production.">
+<meta property="og:image" content="https://appel-man.github.io/Portfolio/Avatar.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%231b120b'/%3E%3Cpath d='M20 35V29M20 29C15.5 27.5 11.5 23 10.6 13.5C10.3 10.5 10.6 7.6 11.8 5M11.4 19.5C9 18.6 6.8 17 5.4 14.6M10.7 12.4C8.8 11.4 7.3 9.8 6.4 7.6M20 29C24.5 27.5 28.5 23 29.4 13.5C29.7 10.5 29.4 7.6 28.2 5M28.6 19.5C31 18.6 33.2 17 34.6 14.6M29.3 12.4C31.2 11.4 32.7 9.8 33.6 7.6' fill='none' stroke='%23e3a857' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/big-shoulders-stencil-display@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/big-shoulders-display@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/literata@5/index.css">
+<script>
+  document.documentElement.classList.add('js');
+  /* Failsafe: never leave the intro hidden if something below fails to load */
+  setTimeout(function () { document.documentElement.classList.add('loaded'); }, 3500);
+</script>
+<style>
+/* ==========================================================================
+   Tokens. Colours are taken from the avatar: walnut and oak wood grain,
+   honey from the bow, bone from the hands and shirt, char from the antlers.
+   ========================================================================== */
+:root {
+  --walnut: #1b120b;
+  --bark: #2a1b10;
+  --grain: #8a5a30;
+  --honey: #e3a857;
+  --honey-2: #f2c27c;
+  --bone: #f3e7d0;
+  --text: #e0d0b4;
+  --muted: #b39d7f;
+  --char: #120b06;
+  --line: rgba(138, 90, 48, .38);
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;700&family=Wellfleet&family=Graduate&family=Inter:wght@300;400;600&display=swap"
-        rel="stylesheet">
+  --ff-stencil: 'Big Shoulders Stencil Display Variable', 'Big Shoulders Stencil Display', Impact, 'Anton', 'Arial Narrow', sans-serif;
+  --ff-ui: 'Big Shoulders Display Variable', 'Big Shoulders Display', 'Arial Narrow', 'Liberation Sans Narrow', 'Roboto Condensed', sans-serif;
+  --ff-body: 'Literata Variable', 'Literata', Georgia, 'Gelasio', 'Times New Roman', serif;
 
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  --fs-body: clamp(1rem, .96rem + .22vw, 1.125rem);
+  --pad: clamp(1.25rem, 5vw, 4rem);
+  --max: 1320px;
+  --nav-h: 76px;
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --ease-io: cubic-bezier(.76, 0, .24, 1);
+}
 
-    <style>
-        :root {
-            /* Enhanced Color Palette */
-            --bg-dark: #0a0500;
-            --bg-darker: #050300;
-            --primary: #ff8000;
-            --primary-dim: #cc6600;
-            --primary-glow: rgba(255, 128, 0, 0.4);
-            --secondary: #be9e51;
-            --text-main: #e0e0e0;
-            --text-muted: #a0a0a0;
-            --glass-bg: rgba(20, 10, 0, 0.65);
-            --glass-border: rgba(255, 128, 0, 0.2);
-            --font-display: 'Wellfleet', cursive;
-            --font-mono: 'Martian Mono', monospace;
-            --font-body: 'Inter', sans-serif;
-            /* Fallback for "Graduate0" for readability */
-        }
+*, *::before, *::after { box-sizing: border-box; }
+html {
+  background: var(--walnut);
+  color-scheme: dark;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--nav-h) + 1.25rem);
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+html.menu-open, html.palette-open { overflow: hidden; }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            scroll-behavior: smooth;
-        }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  line-height: 1.72;
+  color: var(--text);
+  background: var(--walnut);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+}
+img, svg, canvas { display: block; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+::selection { background: var(--honey); color: var(--char); }
+:focus-visible { outline: 2px solid var(--honey); outline-offset: 3px; border-radius: 6px; }
+[tabindex="-1"]:focus { outline: none; }
+.sr-only {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+.skip {
+  position: fixed; left: 1rem; top: -4rem; z-index: 400;
+  padding: .6rem 1.1rem; border-radius: 999px;
+  background: var(--honey); color: var(--char);
+  font-family: var(--ff-ui); font-weight: 700; font-size: 1.05rem; text-decoration: none;
+  transition: top .3s var(--ease-out);
+}
+.skip:focus { top: 1rem; }
+.container { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: var(--pad); }
 
-        body {
-            background-color: var(--bg-dark);
-            color: var(--text-main);
-            font-family: var(--font-body);
-            overflow-x: hidden;
-            line-height: 1.6;
-        }
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+.btn {
+  --bx: 0px; --by: 0px;
+  position: relative; isolation: isolate; overflow: hidden;
+  display: inline-flex; align-items: center; justify-content: center; gap: .6rem;
+  padding: .95rem 1.55rem;
+  border: 1px solid transparent; border-radius: 999px;
+  font-family: var(--ff-ui); font-weight: 720; font-size: 1.2rem; line-height: 1; letter-spacing: .03em;
+  text-decoration: none; cursor: pointer; white-space: nowrap;
+  transform: translate3d(var(--bx), var(--by), 0);
+  transition: transform .6s var(--ease-out), color .35s, border-color .35s, background-color .35s;
+}
+.btn svg { width: 18px; height: 18px; flex: none; }
+.btn-primary { background: var(--honey); color: var(--char); }
+.btn-primary::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit;
+  background: var(--bone);
+  transform: translateY(101%);
+  transition: transform .55s var(--ease-out);
+}
+.btn-primary:hover::before, .btn-primary:focus-visible::before { transform: translateY(0); }
+.btn-ghost { color: var(--bone); border-color: rgba(243, 231, 208, .24); background: rgba(27, 18, 11, .35); }
+.btn-ghost:hover { border-color: var(--honey); color: var(--honey-2); }
+.btn-sm { padding: .62rem 1.1rem; font-size: 1.08rem; }
 
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
+/* ==========================================================================
+   Navigation
+   ========================================================================== */
+.nav {
+  position: fixed; inset: 0 0 auto; z-index: 50;
+  transition: transform .6s var(--ease-out), background-color .4s;
+}
+.nav::after {
+  content: ''; position: absolute; inset: auto 0 0; height: 1px;
+  background: var(--line); opacity: 0; transition: opacity .4s;
+}
+.nav.is-scrolled {
+  background: rgba(27, 18, 11, .84);
+  -webkit-backdrop-filter: blur(14px) saturate(1.15);
+  backdrop-filter: blur(14px) saturate(1.15);
+}
+.nav.is-scrolled::after { opacity: 1; }
+.nav.is-hidden { transform: translateY(-105%); }
+.nav:focus-within { transform: none; }
+html.menu-open .nav { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+html.menu-open .nav::after { opacity: 0; }
+.nav-inner { height: var(--nav-h); display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.5rem); }
 
-        ::-webkit-scrollbar-track {
-            background: var(--bg-darker);
-        }
+.brand {
+  display: inline-flex; align-items: center; gap: .65rem;
+  color: var(--bone); text-decoration: none;
+  font-family: var(--ff-ui); font-weight: 800; font-size: 1.5rem; line-height: 1; letter-spacing: .02em;
+}
+.brand-mark { width: 36px; height: 36px; flex: none; overflow: visible; }
+.brand-mark path { fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.brand-mark .base { stroke: rgba(243, 231, 208, .3); }
+.brand-mark .prog { stroke: var(--honey); stroke-dasharray: 1; stroke-dashoffset: var(--dash, 1); }
+.brand-mark circle { fill: var(--bone); }
 
-        ::-webkit-scrollbar-thumb {
-            background: var(--primary-dim);
-            border-radius: 4px;
-        }
+.nav-inner > nav { margin-left: auto; }
+.nav-links { position: relative; display: flex; gap: .1rem; margin: 0; padding: 0; list-style: none; }
+.nav-links a {
+  display: block; padding: .5rem .9rem;
+  color: var(--muted); text-decoration: none;
+  font-family: var(--ff-ui); font-weight: 650; font-size: 1.18rem; letter-spacing: .03em;
+  transition: color .3s;
+}
+.nav-links a:hover, .nav-links a[aria-current] { color: var(--bone); }
+.nav-indicator {
+  position: absolute; left: 0; bottom: .1rem; height: 2px; width: 0;
+  border-radius: 2px; background: var(--honey); opacity: 0; pointer-events: none;
+  transition: transform .6s var(--ease-out), width .6s var(--ease-out), opacity .3s;
+}
+.nav-tools { display: flex; align-items: center; gap: .6rem; }
+.search-btn {
+  display: inline-flex; align-items: center; gap: .55rem;
+  padding: .45rem .5rem .45rem .85rem;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: rgba(42, 27, 16, .45); color: var(--muted); cursor: pointer;
+  font-family: var(--ff-ui); font-weight: 650; font-size: 1.08rem; letter-spacing: .03em;
+  transition: color .3s, border-color .3s;
+}
+.search-btn:hover { color: var(--bone); border-color: var(--grain); }
+.search-btn svg { width: 16px; height: 16px; }
+kbd {
+  display: inline-block; padding: .1rem .42rem;
+  border: 1px solid rgba(138, 90, 48, .6); border-bottom-width: 2px; border-radius: 6px;
+  font-family: var(--ff-ui); font-weight: 700; font-size: .88em; line-height: 1.2; color: var(--bone);
+}
+.menu-btn {
+  display: none; position: relative; width: 46px; height: 46px; padding: 0;
+  border: 1px solid var(--line); border-radius: 50%;
+  background: rgba(42, 27, 16, .55); cursor: pointer;
+}
+.menu-btn span {
+  position: absolute; left: 14px; right: 14px; height: 1.5px; background: var(--bone);
+  transition: transform .5s var(--ease-out), top .5s var(--ease-out);
+}
+.menu-btn span:nth-child(1) { top: 18px; }
+.menu-btn span:nth-child(2) { top: 26px; }
+.menu-btn[aria-expanded="true"] span:nth-child(1) { top: 22px; transform: rotate(45deg); }
+.menu-btn[aria-expanded="true"] span:nth-child(2) { top: 22px; transform: rotate(-45deg); }
 
-        ::-webkit-scrollbar-thumb:hover {
-            background: var(--primary);
-        }
+/* Mobile menu */
+.menu {
+  position: fixed; inset: 0; z-index: 45;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 2rem;
+  padding: calc(var(--nav-h) + 2rem) var(--pad) calc(2rem + env(safe-area-inset-bottom));
+  background: var(--walnut);
+  clip-path: circle(0 at calc(100% - var(--pad) - 23px) calc(var(--nav-h) / 2));
+  visibility: hidden;
+  transition: clip-path .8s var(--ease-io), visibility 0s .8s;
+}
+.menu.is-open {
+  clip-path: circle(150vmax at calc(100% - var(--pad) - 23px) calc(var(--nav-h) / 2));
+  visibility: visible;
+  transition: clip-path .8s var(--ease-io), visibility 0s;
+}
+.menu ul { margin: 0; padding: 0; list-style: none; }
+.menu li a {
+  display: block; padding: .06em 0;
+  font-family: var(--ff-stencil); font-weight: 820; text-transform: uppercase;
+  font-size: clamp(3rem, 16vw, 5.5rem); line-height: 1; color: var(--bone); text-decoration: none;
+  opacity: 0; transform: translateY(28px);
+  transition: transform .7s var(--ease-out), opacity .7s var(--ease-out), color .3s;
+}
+.menu.is-open li a { opacity: 1; transform: none; transition-delay: calc(.18s + var(--i) * .06s), calc(.18s + var(--i) * .06s), 0s; }
+.menu li a:hover { color: var(--honey); }
+.menu-foot { display: grid; gap: .75rem; }
 
-        /* Selection */
-        ::selection {
-            color: var(--bg-dark);
-            background: var(--primary);
-        }
+/* ==========================================================================
+   Hero
+   ========================================================================== */
+.hero {
+  position: relative; isolation: isolate; overflow: hidden;
+  min-height: 100vh; min-height: 100svh;
+  display: flex; align-items: center;
+  padding: calc(var(--nav-h) + clamp(1rem, 4vh, 3rem)) 0 clamp(4.5rem, 10vh, 6.5rem);
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0; z-index: -2;
+  background:
+    radial-gradient(55% 55% at 72% 40%, rgba(138, 90, 48, .2), transparent 70%),
+    radial-gradient(45% 40% at 0% 85%, rgba(138, 90, 48, .1), transparent 70%);
+  -webkit-mask-image: linear-gradient(#000 70%, transparent);
+  mask-image: linear-gradient(#000 70%, transparent);
+}
+.hero-canvas { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; }
+.hero-inner {
+  display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+  align-items: center; gap: clamp(1.5rem, 4vw, 4rem);
+}
+.hello { margin: 0 0 .5rem; font-style: italic; font-size: clamp(1.05rem, .95rem + .45vw, 1.35rem); color: var(--muted); }
+.name {
+  margin: 0;
+  font-family: var(--ff-stencil); font-weight: 820; text-transform: uppercase;
+  font-size: clamp(4rem, min(14.5vw, 25vh), 13.5rem);
+  line-height: .84; letter-spacing: -.006em; white-space: nowrap; color: var(--bone);
+}
+.name .line { display: inline-block; overflow: hidden; vertical-align: top; padding: .03em .02em .03em 0; }
+.name .ch { display: inline-block; }
+.role {
+  margin: 1.1rem 0 1.2rem;
+  font-family: var(--ff-ui); font-weight: 700; font-size: clamp(1.6rem, 1.15rem + 1.6vw, 2.6rem);
+  line-height: 1.05; letter-spacing: .012em; color: var(--honey);
+}
+.disciplines { display: flex; flex-wrap: wrap; gap: .55rem; max-width: 38rem; margin: 0 0 2.3rem; padding: 0; list-style: none; }
+.disciplines a {
+  display: inline-flex; align-items: center; gap: .55rem;
+  padding: .42rem .95rem .42rem .75rem;
+  border: 1px solid var(--line); border-radius: 999px;
+  font-size: .95rem; line-height: 1.3; color: var(--text); text-decoration: none;
+  transition: border-color .3s, color .3s, background-color .3s;
+}
+.disciplines a::before {
+  content: ''; flex: none; width: 7px; height: 7px; border-radius: 50%;
+  border: 1px solid var(--honey); transition: background-color .3s;
+}
+.disciplines a:hover { border-color: var(--honey); color: var(--bone); background: rgba(227, 168, 87, .08); }
+.disciplines a:hover::before { background: var(--honey); }
+.hero-cta { display: flex; flex-wrap: wrap; gap: .8rem; }
 
-        /* Canvas Background */
-        #bg-canvas {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: -2;
-            /* Fallback gradient if canvas fails or takes time */
-            background: radial-gradient(circle at center, #1a0d00 0%, #000000 100%);
-        }
+.avatar-wrap { position: relative; justify-self: center; width: min(100%, clamp(260px, 36vw, 460px)); aspect-ratio: 1; margin: 0; perspective: 1000px; }
+.avatar-glow {
+  position: absolute; inset: -4%; z-index: -1; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(227, 168, 87, .26), rgba(227, 168, 87, .08) 55%, transparent 76%);
+}
+.avatar-shadow {
+  position: absolute; left: 30%; right: 30%; top: 73.5%; height: 7%; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(8, 5, 2, .8), transparent);
+}
+.avatar { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; }
+.avatar img {
+  width: 100%; height: 100%; object-fit: contain;
+  -webkit-user-select: none; user-select: none; -webkit-user-drag: none;
+  filter: drop-shadow(0 0 1.5px rgba(243, 231, 208, .4)) drop-shadow(0 22px 26px rgba(0, 0, 0, .5));
+}
+.avatar-wrap figcaption {
+  position: absolute; left: 50%; top: 82%; transform: translateX(-50%);
+  display: flex; align-items: center; gap: .6rem; white-space: nowrap;
+  font-family: var(--ff-ui); font-weight: 650; font-size: 1.02rem; letter-spacing: .04em; color: var(--muted);
+}
+.avatar-wrap figcaption::before { content: ''; width: 22px; height: 1px; background: var(--honey); }
 
-        /* Fallback Image Layer (Original request compatibility) */
-        #background-image {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: -3;
-            object-fit: cover;
-            opacity: 0.15;
-            /* Subtle blend */
-            filter: grayscale(100%) contrast(120%);
-        }
+.hero-foot { position: absolute; left: 0; right: 0; bottom: clamp(1.25rem, 3vh, 2rem); }
+.scroll-cue {
+  display: inline-flex; align-items: center; gap: .8rem;
+  color: var(--muted); text-decoration: none;
+  font-family: var(--ff-ui); font-weight: 650; font-size: 1.02rem; letter-spacing: .05em;
+  transition: color .3s;
+}
+.scroll-cue:hover { color: var(--bone); }
+.scroll-cue .track { position: relative; width: 1px; height: 44px; overflow: hidden; background: rgba(243, 231, 208, .2); }
+.scroll-cue .track::after {
+  content: ''; position: absolute; left: -1px; top: -12px; width: 3px; height: 12px; border-radius: 2px;
+  background: var(--honey); animation: cue 2.4s var(--ease-io) infinite;
+}
+@keyframes cue { 0% { transform: translateY(0); } 70%, 100% { transform: translateY(68px); } }
 
-        /* Navigation */
-        #top-bar {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            padding: 1rem 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            z-index: 1000;
-            background: rgba(10, 5, 0, 0.8);
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid var(--glass-border);
-            transition: all 0.3s ease;
-        }
+/* Intro sequence (only when JS runs) */
+.js .name .ch { transform: translateY(108%); }
+.js.loaded .name .ch { transform: none; transition: transform 1.1s var(--ease-out); transition-delay: calc(140ms + var(--i) * 45ms); }
+.js .hero-fade { opacity: 0; transform: translateY(16px); }
+.js.loaded .hero-fade { opacity: 1; transform: none; transition: opacity 1s var(--ease-out), transform 1s var(--ease-out); transition-delay: var(--d, 0ms); }
+.js .avatar-wrap { opacity: 0; transform: scale(.94); }
+.js.loaded .avatar-wrap { opacity: 1; transform: none; transition: opacity 1.2s var(--ease-out) .25s, transform 1.4s var(--ease-out) .25s; }
 
-        #title {
-            font-family: var(--font-mono);
-            font-weight: 700;
-            font-size: 1.2rem;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            background: linear-gradient(90deg, var(--primary), var(--secondary), var(--primary-glow));
-            background-size: 400% 400%;
-            animation: glow 3s ease infinite;
-            text-shadow: 0 0 10px var(--primary-glow);
-            z-index: 10;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
+/* ==========================================================================
+   Sections
+   ========================================================================== */
+.section { position: relative; isolation: isolate; padding-block: clamp(4rem, 8vw, 7rem); }
+.h2 {
+  margin: 0;
+  font-family: var(--ff-stencil); font-weight: 820; text-transform: uppercase;
+  font-size: clamp(3.1rem, 1.9rem + 5.4vw, 7.25rem); line-height: .86; letter-spacing: -.004em;
+  color: var(--bone);
+}
+.js .reveal-h { clip-path: inset(0 100% 0 0); transition: clip-path 1.3s var(--ease-out); }
+.js .reveal-h.in { clip-path: inset(0 0 0 0); }
+.faq .h2 { font-size: clamp(2.8rem, 1.6rem + 4.2vw, 6rem); }
+.split { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); gap: clamp(2.5rem, 7vw, 7rem); align-items: start; }
+.sticky { position: sticky; top: calc(var(--nav-h) + 2.5rem); }
 
-        .glowing-line {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            height: 2px;
-            background: linear-gradient(90deg, transparent, var(--primary), transparent);
-            animation: scanline 3s linear infinite;
-        }
+/* About */
+.about::before {
+  content: ''; position: absolute; inset: 0; z-index: -1;
+  background: radial-gradient(40% 30% at 90% 12%, rgba(138, 90, 48, .12), transparent 70%);
+}
+.lead { margin: 1.6rem 0 0; max-width: 15ch; font-size: clamp(1.55rem, 1.15rem + 1.5vw, 2.45rem); line-height: 1.22; font-weight: 360; color: var(--bone); }
 
-        @keyframes scanline {
-            0% {
-                transform: translateX(-100%);
-            }
+.trail { --tp: clamp(2rem, 4vw, 3rem); --p: 0; --tail: 0px; position: relative; margin: 0; padding: 0 0 0 var(--tp); list-style: none; }
+.trail::before, .trail > .trail-line {
+  content: ''; position: absolute; left: 6px; top: calc(.62rem + 6px); bottom: var(--tail); width: 1px;
+  padding: 0; background: var(--line);
+}
+.trail > .trail-line { background: linear-gradient(var(--honey), var(--honey-2)); transform-origin: top; transform: scaleY(var(--p)); }
+.trail > li { position: relative; padding-bottom: clamp(2.75rem, 5vw, 4.25rem); }
+.trail > li:last-child { padding-bottom: 0; }
+.trail-node {
+  position: absolute; left: calc(-1 * var(--tp) - .5px); top: .62rem;
+  width: 13px; height: 13px; border-radius: 50%;
+  background: var(--walnut); border: 1px solid var(--grain);
+  transition: background-color .5s, border-color .5s, box-shadow .5s;
+}
+.trail > li.is-past .trail-node, .trail > li.is-active .trail-node { background: var(--honey); border-color: var(--honey); }
+.trail > li.is-active .trail-node { box-shadow: 0 0 0 6px rgba(227, 168, 87, .16); }
+.trail h3 {
+  margin: 0 0 .8rem;
+  font-family: var(--ff-ui); font-weight: 750; font-size: clamp(1.45rem, 1.15rem + .9vw, 1.95rem);
+  line-height: 1.1; letter-spacing: .012em; color: var(--honey);
+}
+.trail p { margin: 0; max-width: 66ch; transition: opacity .6s; }
+@media (min-width: 900px) and (hover: hover) {
+  .trail.has-active > li:not(.is-active) p { opacity: .55; }
+}
+.prose a {
+  color: var(--bone);
+  text-decoration: underline; text-decoration-color: rgba(227, 168, 87, .3);
+  text-decoration-thickness: 1px; text-underline-offset: .22em;
+  transition: color .25s, text-decoration-color .25s;
+}
+.prose a:hover { color: var(--honey-2); text-decoration-color: currentColor; }
 
-            100% {
-                transform: translateX(100%);
-            }
-        }
+/* Samples */
+.samples-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 1.75rem 3rem; margin-bottom: clamp(2rem, 4vw, 3rem); }
+.samples-intro { margin: 1.25rem 0 0; max-width: 34ch; color: var(--muted); font-size: clamp(1.05rem, 1rem + .3vw, 1.2rem); }
+.tabs {
+  position: relative; display: inline-flex; padding: .35rem;
+  border: 1px solid var(--line); border-radius: 999px; background: rgba(42, 27, 16, .55);
+}
+.tab {
+  position: relative; z-index: 1;
+  display: inline-flex; align-items: baseline; justify-content: center; gap: .45rem;
+  padding: .62rem 1.15rem; border: 0; border-radius: 999px; background: none; cursor: pointer;
+  font-family: var(--ff-ui); font-weight: 720; font-size: 1.12rem; line-height: 1.1; letter-spacing: .03em; white-space: nowrap;
+  color: var(--muted); transition: color .35s;
+}
+.tab:hover { color: var(--bone); }
+.tab[aria-selected="true"] { color: var(--char); }
+.tab .count { font-size: .82em; opacity: .7; font-variant-numeric: tabular-nums; }
+.tab-pill {
+  position: absolute; top: .35rem; bottom: .35rem; left: 0; z-index: 0; width: 0;
+  border-radius: 999px; background: var(--honey);
+  transition: transform .6s var(--ease-out), width .6s var(--ease-out);
+}
+.tab-panel[hidden] { display: none; }
+.rows { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.row {
+  position: relative; isolation: isolate;
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr) auto;
+  align-items: baseline; gap: .5rem clamp(1.5rem, 3vw, 2.75rem);
+  padding: clamp(1.25rem, 2.2vw, 1.7rem) .5rem;
+  border-bottom: 1px solid var(--line);
+}
+.row::before {
+  content: ''; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(90deg, rgba(227, 168, 87, .11), rgba(227, 168, 87, .015) 80%);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform .7s var(--ease-out);
+}
+.row:hover::before, .row:focus-within::before { transform: scaleX(1); }
+.row-link { color: var(--bone); text-decoration: none; }
+.row-link::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+.row-link:focus-visible { outline: none; }
+.row:has(.row-link:focus-visible) { outline: 2px solid var(--honey); outline-offset: -2px; }
+.row-title {
+  display: inline-block;
+  font-family: var(--ff-ui); font-weight: 720; font-size: clamp(1.5rem, 1.1rem + 1.15vw, 2.2rem); line-height: 1.08; letter-spacing: .01em;
+  transition: color .35s, transform .6s var(--ease-out);
+}
+.row:hover .row-title { color: var(--honey-2); transform: translateX(.5rem); }
+.row-desc { margin: 0; max-width: 62ch; color: var(--muted); }
+.row-desc a { position: relative; z-index: 2; }
+.row-go {
+  align-self: start; margin-top: -.2rem; display: grid; place-items: center;
+  width: 2.75rem; height: 2.75rem; border-radius: 50%;
+  border: 1px solid var(--line); color: var(--muted);
+  transition: background-color .35s, color .35s, border-color .35s, transform .6s var(--ease-out);
+}
+.row-go svg { width: 18px; height: 18px; }
+.row:hover .row-go { background: var(--honey); border-color: var(--honey); color: var(--char); transform: rotate(-45deg); }
+.row-private .row-title { color: var(--muted); }
+.row-private .row-go { border-style: dashed; }
+.row-private::before { display: none; }
+.teams { display: grid; gap: .4rem; margin: .7rem 0 0; padding: 0; list-style: none; }
+.teams li { position: relative; padding-left: 1.1rem; }
+.teams li::before { content: ''; position: absolute; left: 0; top: .82em; width: 7px; height: 1px; background: var(--honey); }
+.teams b { color: var(--bone); font-weight: 600; }
+.js .rows[data-pending] .row { opacity: 0; }
+.rows.animate .row { animation: rowIn .8s var(--ease-out) both; animation-delay: calc(var(--i, 0) * 50ms); }
+@keyframes rowIn { from { opacity: 0; transform: translateY(16px); } }
 
-        #navigator {
-            display: flex;
-            gap: 2rem;
-        }
+/* FAQ */
+.faq::before {
+  content: ''; position: absolute; inset: 0; z-index: -1;
+  background: radial-gradient(40% 35% at 5% 40%, rgba(138, 90, 48, .1), transparent 70%);
+}
+.acc { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.acc-item { border-bottom: 1px solid var(--line); }
+.acc-btn {
+  width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem;
+  padding: 1.35rem 0; border: 0; background: none; cursor: pointer; text-align: left;
+  font-family: var(--ff-body); font-weight: 500; font-size: clamp(1.1rem, 1rem + .45vw, 1.38rem); line-height: 1.35;
+  color: var(--bone); transition: color .3s;
+}
+.acc-btn:hover { color: var(--honey-2); }
+.acc-icon {
+  position: relative; flex: none; width: 2.3rem; height: 2.3rem; border-radius: 50%;
+  border: 1px solid var(--line); color: var(--bone);
+  transition: background-color .35s, border-color .35s, color .35s;
+}
+.acc-icon::before, .acc-icon::after {
+  content: ''; position: absolute; left: 50%; top: 50%; width: 12px; height: 1.5px; background: currentColor;
+  transform: translate(-50%, -50%);
+}
+.acc-icon::after { transform: translate(-50%, -50%) rotate(90deg); transition: transform .5s var(--ease-out); }
+.acc-item.is-open .acc-icon { background: var(--honey); border-color: var(--honey); color: var(--char); }
+.acc-item.is-open .acc-icon::after { transform: translate(-50%, -50%) rotate(0deg); }
+.acc-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .6s var(--ease-out); }
+.acc-item.is-open .acc-panel { grid-template-rows: 1fr; }
+.acc-panel > div { min-height: 0; overflow: hidden; visibility: hidden; transition: visibility 0s .6s; }
+.acc-item.is-open .acc-panel > div { visibility: visible; transition-delay: 0s; }
+html:not(.js) .acc-panel { grid-template-rows: 1fr; }
+html:not(.js) .acc-panel > div { visibility: visible; }
+.acc-panel p { margin: 0 0 1.6rem; max-width: 62ch; padding-right: 3.5rem; color: var(--muted); }
+.clock {
+  display: inline-flex; align-items: center; gap: .45rem;
+  padding: .05rem .6rem; border: 1px solid var(--line); border-radius: 999px;
+  color: var(--bone); text-decoration: none; font-variant-numeric: tabular-nums; white-space: nowrap;
+  transition: border-color .3s, color .3s;
+}
+.clock::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--honey); animation: blink 2s infinite; }
+.clock:hover { border-color: var(--honey); color: var(--honey-2); }
+@keyframes blink { 50% { opacity: .25; } }
 
-        .navigator-element {
-            font-family: var(--font-display);
-            font-weight: bold;
-            color: var(--primary);
-            text-decoration: none;
-            text-transform: uppercase;
-            font-size: 0.9rem;
-            position: relative;
-            transition: color 0.3s ease;
-        }
+/* Contact crate */
+.contact { padding-top: clamp(1rem, 4vw, 3rem); }
+.crate {
+  position: relative; isolation: isolate; overflow: hidden;
+  padding: clamp(1.75rem, 5vw, 4.5rem);
+  border: 1px solid rgba(138, 90, 48, .5); border-radius: clamp(18px, 2.5vw, 30px);
+  background: linear-gradient(180deg, #2e1d10, #23160c);
+  box-shadow: inset 0 1px 0 rgba(243, 231, 208, .07), 0 50px 90px -50px rgba(0, 0, 0, .85);
+}
+.crate-grain { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; pointer-events: none; opacity: .8; }
+.crate::after {
+  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(70% 60% at 50% 0%, rgba(227, 168, 87, .1), transparent 70%),
+    linear-gradient(180deg, transparent 55%, rgba(0, 0, 0, .3));
+}
+.crate h2 {
+  margin: 0;
+  font-family: var(--ff-ui); font-weight: 760; font-size: clamp(1.7rem, 1.25rem + 1.5vw, 2.6rem); line-height: 1.05; letter-spacing: .01em;
+  color: var(--bone);
+}
+.crate-text { margin: .7rem 0 0; color: var(--text); }
+.crate-text strong { color: var(--honey-2); font-weight: 600; }
+.crate-name {
+  margin: clamp(1.75rem, 4vw, 3rem) 0 clamp(1.75rem, 4vw, 2.75rem);
+  font-family: var(--ff-stencil); font-weight: 900; text-transform: uppercase;
+  font-size: clamp(4rem, 15vw, 15rem); line-height: .8; letter-spacing: -.004em; white-space: nowrap;
+  color: var(--bone); opacity: .93;
+}
+.crate-name span { display: inline-block; }
+.crate-actions { display: flex; flex-wrap: wrap; gap: .8rem; }
 
-        .navigator-element::after {
-            content: '';
-            position: absolute;
-            width: 0;
-            height: 2px;
-            bottom: -5px;
-            left: 0;
-            background-color: var(--primary);
-            transition: width 0.3s ease;
-        }
+/* Footer */
+.footer { border-top: 1px solid var(--line); padding: 1.75rem 0 calc(1.75rem + env(safe-area-inset-bottom)); }
+.footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 2rem; font-size: .95rem; color: var(--muted); }
+.footer p { margin: 0; }
+.to-top {
+  display: inline-flex; align-items: center; gap: .5rem; padding: .45rem .9rem;
+  border: 1px solid var(--line); border-radius: 999px; background: none; cursor: pointer;
+  font-family: var(--ff-ui); font-weight: 680; font-size: 1.02rem; letter-spacing: .03em; color: var(--muted);
+  transition: color .3s, border-color .3s;
+}
+.to-top:hover { color: var(--bone); border-color: var(--honey); }
+.to-top svg { width: 15px; height: 15px; }
 
-        .navigator-element:hover {
-            color: var(--primary);
-            text-shadow: 0 0 8px var(--primary-glow);
-        }
+/* ==========================================================================
+   Command palette
+   ========================================================================== */
+.palette { position: fixed; inset: 0; z-index: 80; display: grid; justify-items: center; align-items: start; padding: min(14vh, 8rem) 1rem 1rem; }
+.palette[hidden] { display: none; }
+.palette-backdrop { position: absolute; inset: 0; background: rgba(12, 8, 4, .62); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); animation: fade .25s ease-out; }
+.palette-box {
+  position: relative; width: min(640px, 100%); overflow: hidden;
+  border: 1px solid rgba(138, 90, 48, .55); border-radius: 16px;
+  background: #22170e; box-shadow: 0 40px 100px -20px rgba(0, 0, 0, .85);
+  animation: pop .4s var(--ease-out);
+}
+.palette-field { position: relative; border-bottom: 1px solid var(--line); }
+.palette-field svg { position: absolute; left: 1.15rem; top: 50%; width: 18px; height: 18px; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+.palette-input {
+  width: 100%; padding: 1.1rem 1.25rem 1.1rem 3.1rem; border: 0; background: none; outline: none;
+  font: 500 1.1rem/1.4 var(--ff-body); color: var(--bone);
+}
+.palette-input::placeholder { color: var(--muted); opacity: .8; }
+.palette-input::-webkit-search-cancel-button { display: none; }
+.palette-list { max-height: min(56vh, 430px); margin: 0; padding: .5rem; overflow-y: auto; list-style: none; overscroll-behavior: contain; }
+.palette-group { padding: .8rem .75rem .3rem; font-family: var(--ff-ui); font-weight: 720; font-size: .98rem; letter-spacing: .03em; color: var(--grain); }
+.palette-item {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: .62rem .75rem; border-radius: 10px; cursor: pointer; color: var(--text);
+}
+.palette-item[aria-selected="true"] { background: rgba(227, 168, 87, .14); color: var(--bone); }
+.palette-item .hint { flex: none; font-size: .85rem; color: var(--muted); }
+.palette-empty { padding: 1.25rem .75rem; color: var(--muted); }
+.palette-foot { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; padding: .75rem 1.25rem; border-top: 1px solid var(--line); font-size: .85rem; color: var(--muted); }
+@keyframes fade { from { opacity: 0; } }
+@keyframes pop { from { opacity: 0; transform: translateY(-10px) scale(.98); } }
 
-        .navigator-element:hover::after {
-            width: 100%;
-        }
+/* Toast */
+.toast {
+  position: fixed; left: 50%; bottom: max(1.5rem, env(safe-area-inset-bottom)); z-index: 90;
+  padding: .75rem 1.3rem; border-radius: 999px;
+  background: var(--bone); color: var(--char);
+  font-family: var(--ff-ui); font-weight: 720; font-size: 1.08rem; letter-spacing: .02em;
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, .6);
+  transform: translate(-50%, calc(100% + 3rem)); opacity: 0; transition: transform .55s var(--ease-out), opacity .3s;
+  pointer-events: none;
+}
+.toast.show { transform: translate(-50%, 0); opacity: 1; }
 
-        /* Mobile Hamburger */
-        .hamburger {
-            display: none;
-            font-size: 1.5rem;
-            color: var(--primary);
-            cursor: pointer;
-            z-index: 1001;
-        }
+/* ==========================================================================
+   Reticle cursor (mouse only)
+   ========================================================================== */
+.cursor { display: none; }
+html.has-cursor .cursor { display: block; }
+html.has-cursor, html.has-cursor * { cursor: none !important; }
+html.has-cursor input { cursor: text !important; }
+.cursor-ring, .cursor-dot { position: fixed; left: 0; top: 0; z-index: 300; pointer-events: none; opacity: 0; transition: opacity .3s; }
+html.cursor-on .cursor-ring, html.cursor-on .cursor-dot { opacity: 1; }
+html.cursor-off .cursor-ring, html.cursor-off .cursor-dot { opacity: 0; }
+.cursor-ring { width: 44px; height: 44px; margin: -22px 0 0 -22px; }
+.cursor-ring-in { width: 100%; height: 100%; transition: transform .5s var(--ease-out); }
+.cursor-ring svg { width: 100%; height: 100%; fill: none; stroke: rgba(243, 231, 208, .55); stroke-width: 1; transition: stroke .3s; }
+html.cursor-hover .cursor-ring-in { transform: scale(1.3) rotate(45deg); }
+html.cursor-hover .cursor-ring svg { stroke: var(--honey); }
+html.cursor-down .cursor-ring-in { transform: scale(.8); }
+html.cursor-hover.cursor-down .cursor-ring-in { transform: scale(1.1) rotate(45deg); }
+.cursor-dot { width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: var(--honey); }
+.cursor-label {
+  position: absolute; left: 48px; top: 50%;
+  padding: .2rem .62rem; border-radius: 999px;
+  background: var(--bone); color: var(--char);
+  font-family: var(--ff-ui); font-weight: 720; font-size: .95rem; line-height: 1.2; letter-spacing: .03em; white-space: nowrap;
+  opacity: 0; transform: translate(-6px, -50%);
+  transition: opacity .25s, transform .4s var(--ease-out);
+}
+html.cursor-labelled .cursor-label { opacity: 1; transform: translate(0, -50%); }
 
-        /* Main Content Container */
-        #content {
-            max-width: 1000px;
-            margin: 0 auto;
-            padding: 8em 1.5em 4em 1.5em;
-            position: relative;
-        }
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+@media (min-width: 861px) { .menu { display: none; } }
+@media (max-width: 1080px) {
+  .hero-inner { grid-template-columns: minmax(0, 1fr) minmax(0, .8fr); }
+}
+@media (max-width: 860px) {
+  :root { --nav-h: 66px; }
+  .nav-links, .search-btn, .nav-cta { display: none; }
+  .nav-tools { margin-left: auto; }
+  .menu-btn { display: block; }
+  .hero-inner { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 1rem; text-align: center; }
+  .hero-copy { width: 100%; }
+  .avatar-wrap { order: -1; width: min(72vw, 420px, 42svh); }
+  .avatar-wrap figcaption { top: 80%; }
+  .name { font-size: clamp(3.4rem, 19vw, 7.5rem); }
+  .disciplines { justify-content: center; margin-inline: auto; }
+  .hero-cta { justify-content: center; }
+  .hero-foot { display: none; }
+  .split { grid-template-columns: minmax(0, 1fr); }
+  .sticky { position: static; }
+  .lead { max-width: 22ch; }
+  .samples-head { grid-template-columns: minmax(0, 1fr); }
+  .row { grid-template-columns: minmax(0, 1fr) auto; }
+  .row-desc { grid-column: 1 / -1; grid-row: 2; }
+  .row-go { grid-column: 2; grid-row: 1; width: 2.4rem; height: 2.4rem; }
+  .acc-panel p { padding-right: 0; }
+}
+@media (max-width: 520px) {
+  .hero-cta { flex-direction: column; align-items: stretch; }
+  .tabs { display: flex; width: 100%; }
+  .tab { flex: 1 1 auto; padding: .62rem .55rem; font-size: 1.02rem; }
+  .crate-actions .btn { flex: 1 1 100%; }
+  .footer-inner { flex-direction: column; align-items: flex-start; }
+  .palette-foot { display: none; }
+}
+@media (max-width: 400px) {
+  .tab { flex: 1 1 0; padding: .55rem .4rem; font-size: .98rem; white-space: normal; text-align: center; align-items: center; }
+  .tab .count { display: none; }
+}
+/* Phones in landscape and other short screens */
+@media (orientation: landscape) and (max-height: 560px) {
+  .hero { min-height: auto; padding: calc(var(--nav-h) + 1.25rem) 0 2.5rem; align-items: center; }
+  .hero-inner { grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); justify-items: stretch; text-align: left; }
+  .avatar-wrap { order: 0; justify-self: center; width: min(36vw, 74vh); }
+  .name { font-size: clamp(3rem, min(10.5vw, 25vh), 9rem); }
+  .role { margin: .6rem 0 .8rem; }
+  .disciplines { justify-content: flex-start; gap: .4rem; margin: 0 0 1.4rem; }
+  .disciplines a { font-size: .85rem; padding: .3rem .75rem .3rem .6rem; }
+  .hero-cta { flex-direction: row; justify-content: flex-start; }
+  .hero-foot { display: none; }
+}
 
-        /* Cards / Sections */
-        .section {
-            background: var(--glass-bg);
-            backdrop-filter: blur(12px);
-            border: 1px solid var(--glass-border);
-            border-radius: 12px;
-            padding: 3em;
-            margin-bottom: 4em;
-            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
-            position: relative;
-            overflow: hidden;
-            transform: translateY(30px);
-            opacity: 0;
-            transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.6s ease;
-        }
-
-        .section.visible {
-            transform: translateY(0);
-            opacity: 1;
-        }
-
-        /* Decorative Corners for Cyber feel */
-        .section::before,
-        .section::after {
-            content: '';
-            position: absolute;
-            width: 0;
-            height: 0;
-            border: 2px solid var(--primary);
-            transition: all 0.3s ease;
-        }
-
-        .section::before {
-            top: 0;
-            left: 0;
-            border-right: none;
-            border-bottom: none;
-        }
-
-        .section::after {
-            bottom: 0;
-            right: 0;
-            border-left: none;
-            border-top: none;
-        }
-
-        .section:hover::before,
-        .section:hover::after {
-            width: 100%;
-            height: 100%;
-            opacity: 0.1;
-            pointer-events: none;
-        }
-
-        /* Typography */
-        h1 {
-            font-family: var(--font-display);
-            font-size: 2.5rem;
-            margin-bottom: 0.5rem;
-            text-align: center;
-            background: linear-gradient(90deg, var(--primary), var(--secondary), var(--primary-glow));
-            background-size: 400% 400%;
-            animation: glow 3s ease infinite;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            text-shadow: 0 0 20px rgba(255, 128, 0, 0.1);
-        }
-
-        @keyframes glow {
-            0% {
-                -webkit-filter: blur(0px);
-                background-position: 0% 50%;
-            }
-
-            50% {
-                background-position: 100% 50%;
-            }
-
-            100% {
-                background-position: 0% 50%;
-            }
-        }
-
-        .strong-title {
-            display: block;
-            font-family: var(--font-mono);
-            color: var(--primary);
-            text-align: center;
-            font-size: 1.2rem;
-            margin-bottom: 1.5rem;
-            letter-spacing: 1px;
-        }
-
-        p {
-            margin-bottom: 1.2em;
-            color: var(--text-main);
-            font-size: 1.05rem;
-        }
-
-        a {
-            color: var(--secondary);
-            text-decoration: none;
-            border-bottom: 0;
-            transition: all 0.2s ease;
-        }
-
-        a:hover {
-            color: var(--primary);
-            border-bottom-style: solid;
-            text-shadow: 0 0 5px var(--primary-glow);
-        }
-
-        /* Intro Section Specifics */
-        .intro-container {
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        #intro img {
-            width: 150px;
-            height: 150px;
-            border-radius: 50%;
-            border: 3px solid var(--primary);
-            box-shadow: 0 0 20px var(--primary-glow);
-            margin-top: 2em;
-            object-fit: cover;
-            transition: transform 0.3s ease;
-        }
-
-        #intro img:hover {
-            transform: scale(1.05) rotate(5deg);
-        }
-
-        /* About Section Links Styling (Tag style for readability) */
-        .section a {
-            display: inline-block;
-            background: rgba(255, 128, 0, 0.05);
-            padding: 0 4px;
-            border-radius: 4px;
-            border: none;
-            font-family: var(--font-mono);
-            font-size: 0.9em;
-        }
-
-        .section a:hover {
-            background: rgba(255, 128, 0, 0.2);
-        }
-
-        /* Samples & FAQ Lists */
-        .samples-list p {
-            border-left: 2px solid var(--glass-border);
-            padding-left: 1rem;
-            margin-left: 0.5rem;
-        }
-
-        .faq-item {
-            margin-bottom: 2rem;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-            padding-bottom: 1rem;
-        }
-
-        .faq-item:last-child {
-            border-bottom: none;
-        }
-
-        /* Footer */
-        footer {
-            text-align: center;
-            padding: 3em;
-            background: rgba(0, 0, 0, 0.8);
-            border-top: 1px solid var(--glass-border);
-            color: var(--text-muted);
-            font-family: var(--font-mono);
-            font-size: 0.8rem;
-        }
-
-        ul.menu {
-            list-style: none;
-            display: flex;
-            justify-content: center;
-            gap: 2rem;
-        }
-
-        /* Responsive */
-        @media only screen and (max-width: 790px) {
-            .hamburger {
-                display: block;
-            }
-
-            #navigator {
-                position: fixed;
-                top: 0;
-                right: -100%;
-                width: 70%;
-                height: 100vh;
-                background: var(--bg-dark);
-                flex-direction: column;
-                justify-content: center;
-                align-items: center;
-                transition: right 0.4s cubic-bezier(0.77, 0, 0.175, 1);
-                border-left: 1px solid var(--glass-border);
-                z-index: 999;
-            }
-
-            #navigator.active {
-                right: 0;
-            }
-
-            .navigator-element {
-                font-size: 1.2rem;
-            }
-
-            #top-bar {
-                padding: 1rem;
-            }
-
-            h1 {
-                font-size: 2rem;
-            }
-
-            .section {
-                padding: 1.5em;
-            }
-        }
-    </style>
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .001ms !important; animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important; transition-delay: 0s !important;
+  }
+  .js .name .ch, .js .hero-fade, .js .avatar-wrap { opacity: 1 !important; transform: none !important; }
+  .js .reveal-h { clip-path: none !important; }
+  .js .rows[data-pending] .row { opacity: 1; }
+  .scroll-cue .track::after, .clock::before { animation: none; }
+}
+</style>
 </head>
-
 <body>
-    <!-- Dynamic Background -->
-    <canvas id="bg-canvas"></canvas>
+<a class="skip" href="#main">Skip to content</a>
 
+<!-- ======================================================= Navigation -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#intro" aria-label="Phylixius, back to the top">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <path class="base" d="M20 35V29M20 29C15.5 27.5 11.5 23 10.6 13.5C10.3 10.5 10.6 7.6 11.8 5M11.4 19.5C9 18.6 6.8 17 5.4 14.6M10.7 12.4C8.8 11.4 7.3 9.8 6.4 7.6M20 29C24.5 27.5 28.5 23 29.4 13.5C29.7 10.5 29.4 7.6 28.2 5M28.6 19.5C31 18.6 33.2 17 34.6 14.6M29.3 12.4C31.2 11.4 32.7 9.8 33.6 7.6"/>
+        <path class="prog" pathLength="1" d="M20 35V29C15.5 27.5 11.5 23 10.6 13.5C10.3 10.5 10.6 7.6 11.8 5M11.4 19.5C9 18.6 6.8 17 5.4 14.6M10.7 12.4C8.8 11.4 7.3 9.8 6.4 7.6"/>
+        <path class="prog" pathLength="1" d="M20 35V29C24.5 27.5 28.5 23 29.4 13.5C29.7 10.5 29.4 7.6 28.2 5M28.6 19.5C31 18.6 33.2 17 34.6 14.6M29.3 12.4C31.2 11.4 32.7 9.8 33.6 7.6"/>
+        <circle cx="11.8" cy="5" r="1.7"/><circle cx="5.4" cy="14.6" r="1.7"/><circle cx="6.4" cy="7.6" r="1.7"/>
+        <circle cx="28.2" cy="5" r="1.7"/><circle cx="34.6" cy="14.6" r="1.7"/><circle cx="33.6" cy="7.6" r="1.7"/>
+        <circle cx="20" cy="35" r="1.9"/>
+      </svg>
+      <span>Phylixius</span>
+    </a>
+    <nav aria-label="Sections">
+      <ul class="nav-links">
+        <li><a href="#intro">Intro</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#samples">Samples</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li aria-hidden="true" class="nav-indicator"></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="search-btn" type="button" data-palette-open aria-label="Search the portfolio" data-cursor="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span>Search</span>
+        <kbd data-kbd>Ctrl K</kbd>
+      </button>
+      <a class="btn btn-primary btn-sm nav-cta" href="#contact">Contact</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
 
-    <div id="top-bar">
-        <span id="title">Phylixius's Portfolio</span>
-        <div class="glowing-line"></div>
+<div class="menu" id="menu" inert>
+  <ul>
+    <li><a href="#intro" style="--i:0">Intro</a></li>
+    <li><a href="#about" style="--i:1">About</a></li>
+    <li><a href="#samples" style="--i:2">Samples</a></li>
+    <li><a href="#faq" style="--i:3">FAQ</a></li>
+  </ul>
+  <div class="menu-foot">
+    <a class="btn btn-primary" href="#contact">Contact me on Discord</a>
+    <button class="btn btn-ghost" type="button" data-palette-open>Search the portfolio</button>
+  </div>
+</div>
 
-        <div class="hamburger" id="hamburger-btn">
-            <i class="fas fa-bars"></i>
-        </div>
+<main id="main">
 
-        <div id="navigator">
-            <a class="navigator-element" href="#intro">INTRO</a>
-            <a class="navigator-element" href="#about">ABOUT</a>
-            <a class="navigator-element" href="#samples">SAMPLES</a>
-            <a class="navigator-element" href="#faq">FAQ</a>
-        </div>
+<!-- ======================================================= Intro -->
+<section class="hero" id="intro" aria-label="Intro">
+  <canvas class="hero-canvas" aria-hidden="true"></canvas>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="hello hero-fade" style="--d:80ms">Welcome to my Portfolio</p>
+      <h1 class="name" data-fit>Phylixius</h1>
+      <p class="role hero-fade" style="--d:560ms">IT Generalist</p>
+      <ul class="disciplines hero-fade" style="--d:660ms" aria-label="What I do">
+        <li><a href="#about-programming">Polyglot Programming</a></li>
+        <li><a href="#about-security">CyberSecurity &amp; Ethical Hacking</a></li>
+        <li><a href="#about-systems">System and Network Administration</a></li>
+        <li><a href="#about-media">Media Production</a></li>
+      </ul>
+      <div class="hero-cta hero-fade" style="--d:760ms">
+        <a class="btn btn-primary magnetic" href="#contact">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9.5L4 20z"/></svg>
+          Contact me on Discord
+        </a>
+        <a class="btn btn-ghost magnetic" href="#samples">See my work</a>
+      </div>
+    </div>
+    <figure class="avatar-wrap">
+      <div class="avatar-glow" aria-hidden="true"></div>
+      <div class="avatar-shadow" aria-hidden="true"></div>
+      <div class="avatar">
+        <img src="data:image/webp;base64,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" alt="My Roblox Character" width="352" height="352" draggable="false">
+      </div>
+      <figcaption>My Roblox Character</figcaption>
+    </figure>
+  </div>
+  <div class="hero-foot">
+    <div class="container">
+      <a class="scroll-cue" href="#about"><span class="track" aria-hidden="true"></span>Scroll</a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================= About -->
+<section class="section about" id="about" aria-labelledby="about-title">
+  <div class="container split">
+    <div class="sticky">
+      <h2 class="h2 reveal-h" id="about-title">About me</h2>
+      <p class="lead">Hello there, I am Phylixius.</p>
+    </div>
+    <ol class="trail prose">
+      <li aria-hidden="true" class="trail-line"></li>
+      <li id="about-media">
+        <span class="trail-node" aria-hidden="true"></span>
+        <h3>Media Production</h3>
+        <p>My journey in tech started in 2018 with learning <a href="https://luau-lang.org/">Luau</a>. I later explored <a href="https://www.blender.org/">Blender</a> and <a href="https://www.unrealengine.com/en-US/unreal-engine-5">Unreal Engine 5</a>. I discovered <a href="https://www.roblox.com">Roblox</a> and its game engine <a href="https://create.roblox.com/">Roblox Studio</a>, leading to the creation of my YouTube channel with around 1.5k subscribers. For video editing, I used <a href="https://www.adobe.com/products/premiere.html">Premiere Pro</a>, <a href="https://www.adobe.com/products/aftereffects.html">After Effects</a> for visual effects, and <a href="https://www.adobe.com/products/photoshop.html">Adobe Photoshop</a> and <a href="https://www.photopea.com/">Photopea</a> for thumbnails. I also used <a href="https://www.adobe.com/products/audition.html">Adobe Audition</a> for sound editing and <a href="https://www.image-line.com/">FL Studio</a> for creating music.</p>
+      </li>
+      <li id="about-programming">
+        <span class="trail-node" aria-hidden="true"></span>
+        <h3>Polyglot Programming</h3>
+        <p>I am proficient in <a href="https://discord.com/">Discord</a>, creating and managing <a href="https://discord.com/servers">Servers</a>, <a href="https://discord.com/developers/docs/intro">Bots/Applications</a>, and <a href="https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks">Webhooks</a>. My <a href="https://en.wikipedia.org/wiki/Python_(programming_language)">Python</a> knowledge is extensive, having developed various useful projects. I can build both <a href="https://www.linkedin.com/pulse/static-vs-dynamic-website-key-differences-which-use-w0qec">dynamic and static websites</a> using <a href="https://nodejs.org/en">NodeJs</a> with <a href="https://expressjs.com/">ExpressJs</a> and Python. For hosting, I use <a href="https://render.com/">Render</a>, <a href="https://www.netlify.com/">Netlify</a>, <a href="https://workers.cloudflare.com/">Cloudflare Workers</a>, or my server for the <a href="https://en.wikipedia.org/wiki/Backend">Back-end</a>, with <a href="https://en.wikipedia.org/wiki/HTML">HTML</a>, <a href="https://en.wikipedia.org/wiki/CSS">CSS</a>, and <a href="https://en.wikipedia.org/wiki/JavaScript">JavaScript</a> for the <a href="https://en.wikipedia.org/wiki/Front-end_web_development">front end</a> on <a href="https://pages.cloudflare.com/">Cloudflare Pages</a>, <a href="https://pages.github.com/">Github Pages</a>, <a href="https://vercel.com/">Vercel</a>, <a href="https://nginx.org/en/">Ngnix</a>, and <a href="https://httpd.apache.org/">Apache</a>. I've also worked with several <a href="https://en.wikipedia.org/wiki/Reverse_proxy">reverse proxies</a> such as <a href="https://tailscale.com/kb/1223/funnel">Tailscale Funnel</a>, <a href="https://theboroer.github.io/localtunnel-www/">Localtunnel</a>, <a href="https://loophole.cloud/">Loophole</a>, <a href="https://ngrok.com/">NGROK</a>, <a href="https://serveo.net/">Serveo</a>, <a href="https://caddyserver.com/docs/install">Caddy</a>, and <a href="https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/">Cloudflare Tunnel</a>. I initially used <a href="https://en.wikipedia.org/wiki/JSON">JSON</a> as a <a href="https://en.wikipedia.org/wiki/Database">database</a> before switching to <a href="https://firebase.google.com/">Firebase</a> and several cloudflare databases using advanced <a href="https://en.wikipedia.org/wiki/SQL">SQL</a> queries. I also have experience with <a href="https://www.infinityfree.com/">Infinity Free</a>, <a href="https://freehosting.com/">Freehosting.com</a>, and <a href="https://wordpress.org/">WordPress</a>.</p>
+      </li>
+      <li id="about-security">
+        <span class="trail-node" aria-hidden="true"></span>
+        <h3>CyberSecurity &amp; Ethical Hacking</h3>
+        <p>My interest in cybersecurity has led me to become proficient with <a href="https://www.debian.org/index.html">Debian</a>, <a href="https://tails.net/">Tails</a>, <a href="https://www.kali.org/">Kali Linux</a>, <a href="https://www.parrotsec.org/">Parrot OS</a>, <a href="https://blackarch.org/">BlackArch Linux</a>, and <a href="https://www.torproject.org/">The Onion Router Project</a> as well as it's variant <a href="https://i2p.net/en/">I2P</a>. I have created <a href="https://en.wikipedia.org/wiki/Exploit_(computer_security)">exploits</a> using Python, <a href="https://learn.microsoft.com/en-us/dotnet/csharp/">C#</a>, and <a href="https://en.wikipedia.org/wiki/C%2B%2B">C++</a>, as well as malware with <a href="https://www.metasploit.com/">Metasploit</a> and other tools. I can pretty much read every programming language as they all have common keywords and structure. I also came across some interesting, effective <a href="https://en.wikipedia.org/wiki/Open_source_intelligence">OSINT</a> resources along with several <a href="https://en.wikipedia.org/wiki/Data_breach">Data breach</a> databases, dark web forums, services, and other cybersecurity-related ends. After that, I honed my skills in website penetration testing, using frameworks such as MITRE ATT&amp;CK and STRIDE, mastering techniques such as <a href="https://en.wikipedia.org/wiki/Cross-site_scripting">XSS</a>, <a href="https://en.wikipedia.org/wiki/LDAP_injection">LDAP</a> and <a href="https://en.wikipedia.org/wiki/SQL_injection">SQL injections</a>, <a href="https://en.wikipedia.org/wiki/Cross-site_request_forgery">CSRF</a>, creating <a href="https://en.wikipedia.org/wiki/Phishing">phishing</a> websites, <a href="https://en.wikipedia.org/wiki/Session_hijacking">session hijacking</a>, <a href="https://en.wikipedia.org/wiki/XML_external_entity_attack">XXE</a>, and more. In the real world, I have learned things like <a href="https://en.wikipedia.org/wiki/Man-in-the-middle_attack">MITM</a> using <a href="https://en.wikipedia.org/wiki/ARP_spoofing">ARP Poisoning</a> and <a href="https://en.wikipedia.org/wiki/MAC_flooding">MAC Flooding</a>, advanced <a href="https://en.wikipedia.org/wiki/Social_engineering_(security)">social engineering</a>, <a href="https://en.wikipedia.org/wiki/DNS_spoofing">DNS spoofing</a> with <a href="https://www.wireshark.org/">Wireshark</a>, and understanding <a href="https://en.wikipedia.org/wiki/Symmetric-key_algorithm">symmetric</a> and <a href="https://en.wikipedia.org/wiki/Public-key_cryptography">asymmetric</a> cryptography using the CIA Trial, including <a href="https://en.wikipedia.org/wiki/RSA_(cryptosystem)">RSA</a>, <a href="https://en.wikipedia.org/wiki/Advanced_Encryption_Standard">AES</a>, <a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">ECC</a>, <a href="https://www.geeksforgeeks.org/computer-networks/electronic-code-book-ecb-in-cryptography/">ECB</a> <a href="https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation">CBC/CCM</a>, <a href="https://en.wikipedia.org/wiki/Galois/Counter_Mode">GCM</a>, <a href="https://en.wikipedia.org/wiki/Digital_Signature_Algorithm">DCA</a> <a href="https://en.wikipedia.org/wiki/Secure_Hash_Algorithms">SHA</a>, <a href="https://en.wikipedia.org/wiki/MD5">MD5</a>, and <a href="https://en.wikipedia.org/wiki/Transport_Layer_Security#SSL_1.0,_2.0,_and_3.0">TLS/SSL</a>, and how certifications work: <a href="https://en.wikipedia.org/wiki/Certificate_authority">CA</a> and <a href="https://en.wikipedia.org/wiki/Registration_authority">RA</a>.</p>
+      </li>
+      <li id="about-systems">
+        <span class="trail-node" aria-hidden="true"></span>
+        <h3>System and Network Administration</h3>
+        <p>My interests have also led me to system and network administration, where I completed a one-year comprehensive course on Windows Server. I learned about <a href="https://learn.microsoft.com/en-us/windows/win32/ad/active-directory-domain-services">Domain Controllers</a>, <a href="https://en.wikipedia.org/wiki/Domain_Name_System">DNS servers</a>, <a href="https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview">Active Directory</a>, <a href="https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top">DHCP servers</a>, <a href="https://learn.microsoft.com/en-us/iis/overview/centralized-web-farm-management">Web Server IIS</a>, and more, having it automated with powershell that configures a whole server. Additionally, I am skilled in using <a href="https://en.wikipedia.org/wiki/Virtual_machine">Virtual Machines</a> such as <a href="https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion">VMWare Workstation Pro</a> and <a href="https://en.wikipedia.org/wiki/VMware_ESX">VMWare ESXI</a>, as well as it's open source competitor <a href="https://www.proxmox.com/en/">Proxmox</a>, <a href="https://www.virtualbox.org/">Virtual Box</a>, <a href="https://en.m.wikipedia.org/wiki/Hyper-V">Hyper -V</a> and <a href="https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-overview">Windows Sandbox</a>. Currently, I go to college also learning System- and Network Administration.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ======================================================= Samples -->
+<section class="section samples" id="samples" aria-labelledby="samples-title">
+  <div class="container">
+    <div class="samples-head">
+      <div>
+        <h2 class="h2 reveal-h" id="samples-title">Samples</h2>
+        <p class="samples-intro">Here are listed my best examples that I can share with the public.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Sample categories">
+        <span class="tab-pill" aria-hidden="true"></span>
+        <button class="tab" role="tab" id="tab-groups" aria-controls="panel-groups" aria-selected="true">Groups <span class="count">9</span></button>
+        <button class="tab" role="tab" id="tab-games" aria-controls="panel-games" aria-selected="false" tabindex="-1">Games I Own <span class="count">12</span></button>
+        <button class="tab" role="tab" id="tab-other" aria-controls="panel-other" aria-selected="false" tabindex="-1">Other Projects <span class="count">6</span></button>
+      </div>
     </div>
 
-    <div id="content">
-        <!-- Intro Section -->
-        <div class="wrapper-border">
-            <section class="section outer" id="intro-section">
-                <span class="hash-span" id="intro"> </span>
-                <div class="intro-container">
-                    <h1>Welcome to my Portfolio</h1>
-                    <strong class="strong-title">IT Generalist</strong>
-                    <p style="max-width: 600px; text-align: center;">
-                        Polyglot Programming - CyberSecurity & Ethical Hacking - System and Network
-                        Administration - Media Production
-                    </p>
-                    <img src="./Avatar.webp" alt="My Roblox Character">
-                </div>
-            </section>
-        </div>
-
-        <!-- About Section -->
-        <div class="wrapper-border small-wrapper-border">
-            <section class="section">
-                <span class="hash-span" id="about"> </span>
-                <h1 class="center">ABOUT ME</h1>
-                <p>Hello there, I am <strong>Phylixius</strong>.</p>
-                <br>
-
-                <p>
-                    My journey in tech started in 2018 with learning
-                    <a target="_blank" href="https://luau-lang.org/">Luau</a>. I later explored
-                    <a target="_blank" href="https://www.blender.org/">Blender</a> and
-                    <a target="_blank" href="https://www.unrealengine.com/en-US/unreal-engine-5">Unreal Engine 5</a>. I
-                    discovered
-                    <a target="_blank" href="https://www.roblox.com">Roblox</a> and its game engine
-                    <a target="_blank" href="https://create.roblox.com/">Roblox Studio</a>, leading to the creation of
-                    my YouTube
-                    channel with around 1.5k subscribers. For video editing, I used
-                    <a target="_blank" href="https://www.adobe.com/products/premiere.html">Premiere Pro</a>,
-                    <a target="_blank" href="https://www.adobe.com/products/aftereffects.html">After Effects</a> for
-                    visual effects,
-                    and <a target="_blank" href="https://www.adobe.com/products/photoshop.html">Adobe
-                        Photoshop</a> and
-                    <a target="_blank" href="https://www.photopea.com/">Photopea</a> for thumbnails. I also used
-                    <a target="_blank" href="https://www.adobe.com/products/audition.html">Adobe Audition</a> for sound
-                    editing and
-                    <a target="_blank" href="https://www.image-line.com/">FL Studio</a> for creating music.
-                </p>
-                <p>
-                    I am proficient in <a target="_blank" href="https://discord.com/">Discord</a>, creating and managing
-                    <a target="_blank" href="https://discord.com/servers">Servers</a>,
-                    <a target="_blank" href="https://discord.com/developers/docs/intro">Bots/Applications</a>, and
-                    <a target="_blank"
-                        href="https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks">Webhooks</a>.
-                    My <a target="_blank" href="https://en.wikipedia.org/wiki/Python_(programming_language)">Python</a>
-                    knowledge is extensive, having developed various useful projects. I can build both
-                    <a target="_blank"
-                        href="https://www.linkedin.com/pulse/static-vs-dynamic-website-key-differences-which-use-w0qec">dynamic
-                        and static websites</a>
-                    using <a target="_blank" href="https://nodejs.org/en">NodeJs</a> with
-                    <a target="_blank" href="https://expressjs.com/">ExpressJs</a> and Python. For hosting, I use
-                    <a target="_blank" href="https://render.com/">Render</a>,
-                    <a target="_blank" href="https://www.netlify.com/">Netlify</a>,
-                    <a target="_blank" href="https://workers.cloudflare.com/">Cloudflare Workers</a>, or my server
-                    for the
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Backend">Back-end</a>, with
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/HTML">HTML</a>,
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/CSS">CSS</a>, and
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/JavaScript">JavaScript</a> for the
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Front-end_web_development">front end</a> on
-                    <a target="_blank" href="https://pages.cloudflare.com/">Cloudflare Pages</a>,
-                    <a target="_blank" href="https://pages.github.com/">Github Pages</a>,
-                    <a target="_blank" href="https://vercel.com/">Vercel</a>,
-                    <a target="_blank" href="https://nginx.org/en/">Ngnix</a>, and
-                    <a target="_blank" href="https://httpd.apache.org/">Apache</a>. I've also worked with several
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Reverse_proxy">reverse proxies</a> such as
-                    <a target="_blank" href="https://tailscale.com/kb/1223/funnel">Tailscale Funnel</a>,
-                    <a target="_blank" href="https://theboroer.github.io/localtunnel-www/">Localtunnel</a>,
-                    <a target="_blank" href="https://loophole.cloud/">Loophole</a>,
-                    <a target="_blank" href="https://ngrok.com/">NGROK</a>,
-                    <a target="_blank" href="https://serveo.net/">Serveo</a>,
-                    <a target="_blank" href="https://caddyserver.com/docs/install">Caddy</a>, and
-                    <a target="_blank"
-                        href="https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/">Cloudflare
-                        Tunnel</a>.
-                    I initially used <a target="_blank" href="https://en.wikipedia.org/wiki/JSON">JSON</a> as a
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Database">database</a> before switching to
-                    <a target="_blank" href="https://firebase.google.com/">Firebase</a> and several cloudflare databases
-                    using advanced
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/SQL">SQL</a> queries. I also have experience
-                    with
-                    <a target="_blank" href="https://www.infinityfree.com/">Infinity Free</a>,
-                    <a target="_blank" href="https://freehosting.com/">Freehosting.com</a>, and
-                    <a target="_blank" href="https://wordpress.org/">WordPress</a>.
-                </p>
-                <p>
-                    My interest in cybersecurity has led me to become proficient with
-                    <a target="_blank" href="https://www.debian.org/index.html">Debian</a>,
-                    <a target="_blank" href="https://tails.net/">Tails</a>,
-                    <a target="_blank" href="https://www.kali.org/">Kali Linux</a>,
-                    <a target="_blank" href="https://www.parrotsec.org/">Parrot OS</a>,
-                    <a target="_blank" href="https://blackarch.org/">BlackArch Linux</a>, and
-                    <a target="_blank" href="https://www.torproject.org/">The Onion Router Project</a> as well as it's variant
-                    <a target="_blank" href="https://i2p.net/en/">I2P</a>. I have created
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Exploit_(computer_security)">exploits</a>
-                    using Python,
-                    <a target="_blank" href="https://learn.microsoft.com/en-us/dotnet/csharp/">C#</a>, and
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/C%2B%2B">C++</a>, as well as malware with
-                    <a target="_blank" href="https://www.metasploit.com/">Metasploit</a> and other tools.
-                    I can pretty much read every programming language as they all have common keywords and structure.
-                    I also came across some interesting, effective
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Open_source_intelligence">OSINT</a> resources
-                    along with several <a target="_blank" href="https://en.wikipedia.org/wiki/Data_breach">Data
-                        breach</a>
-                    databases,
-                    dark web forums, services, and other cybersecurity-related ends. After that, I honed my skills in
-                    website
-                    penetration testing, using frameworks such as MITRE ATT&CK and STRIDE, mastering techniques such as
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Cross-site_scripting">XSS</a>,
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/LDAP_injection">LDAP</a> and
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/SQL_injection">SQL injections</a>,
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Cross-site_request_forgery">CSRF</a>,
-                    creating <a target="_blank" href="https://en.wikipedia.org/wiki/Phishing">phishing</a> websites,
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Session_hijacking">session hijacking</a>,
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/XML_external_entity_attack">XXE</a>,
-                    and more. In the real world,
-                    I have learned things like <a target="_blank"
-                        href="https://en.wikipedia.org/wiki/Man-in-the-middle_attack">MITM</a> using
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/ARP_spoofing">ARP Poisoning</a> and
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/MAC_flooding">MAC Flooding</a>,
-                    advanced <a target="_blank"
-                        href="https://en.wikipedia.org/wiki/Social_engineering_(security)">social
-                        engineering</a>,
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/DNS_spoofing">DNS spoofing</a>
-                    with <a target="_blank" href="https://www.wireshark.org/">Wireshark</a>, and understanding
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Symmetric-key_algorithm">symmetric</a> and
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Public-key_cryptography">asymmetric</a>
-                    cryptography using the CIA Trial,
-                    including <a target="_blank" href="https://en.wikipedia.org/wiki/RSA_(cryptosystem)">RSA</a>,
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Advanced_Encryption_Standard">AES</a>,
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">ECC</a>,
-                    <a target="_blank"
-                        href="https://www.geeksforgeeks.org/computer-networks/electronic-code-book-ecb-in-cryptography/">ECB</a>
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation">CBC/CCM</a>,
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Galois/Counter_Mode">GCM</a>,
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Digital_Signature_Algorithm">DCA</a>
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Secure_Hash_Algorithms">SHA</a>,
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/MD5">MD5</a>, and
-                    <a target="_blank"
-                        href="https://en.wikipedia.org/wiki/Transport_Layer_Security#SSL_1.0,_2.0,_and_3.0">TLS/SSL</a>,
-                    and how certifications work:
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Certificate_authority">CA</a> and
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Registration_authority">RA</a>.
-                </p>
-                <p>
-                    My interests have also led me to system and network administration, where I completed a one-year
-                    comprehensive course on
-                    Windows Server. I learned about
-                    <a target="_blank"
-                        href="https://learn.microsoft.com/en-us/windows/win32/ad/active-directory-domain-services">Domain
-                        Controllers</a>,
-                    <a target="_blank" href="https://en.wikipedia.org/wiki/Domain_Name_System">DNS servers</a>,
-                    <a target="_blank"
-                        href="https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview">Active
-                        Directory</a>,
-                    <a target="_blank"
-                        href="https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top">DHCP
-                        servers</a>,
-                    <a target="_blank"
-                        href="https://learn.microsoft.com/en-us/iis/overview/centralized-web-farm-management">Web Server
-                        IIS</a>, and more, having it automated with powershell that configures a whole server.
-                    Additionally, I am skilled in using <a target="_blank"
-                        href="https://en.wikipedia.org/wiki/Virtual_machine">Virtual Machines</a>
-                    such as <a target="_blank" href="https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion">VMWare Workstation Pro</a> and <a target="_blank" href="https://en.wikipedia.org/wiki/VMware_ESX">VMWare ESXI</a>,
-                    as well as it's open source competitor <a target="_blank" href="https://www.proxmox.com/en/">Proxmox</a>, <a target="_blank" href="https://www.virtualbox.org/">Virtual Box</a>, <a target="_blank"
-                        href="https://en.m.wikipedia.org/wiki/Hyper-V" target="_blank" rel="noopener noreferrer">Hyper
-                        -V</a>
-                    and
-                    <a target="_blank"
-                        href="https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-overview">Windows
-                        Sandbox</a>. Currently, I go to college also learning System- and Network Administration.
-            </section>
-        </div>
-
-        <div class="wrapper-border small-wrapper-border">
-            <section class="section samples-list">
-                <span class="hash-span" id="samples"> </span>
-                <h1 class="center">SAMPLES</h1>
-                <p>
-                    Here are listed my best examples that I can share with the public.
-                </p> <br>
-
-                <strong class="strong-title">Groups</strong>
-                <p>
-                    <a target="_blank" href="https://www.roblox.com/groups/3080614/Project-Calling#!/about">The Grand
-                        Clone Army</a>
-                    used to have over 100k members but changed its subject multiple times.
-                </p>
-                <p>
-                    <a target="_blank" href="https://www.roblox.com/groups/9895654/XON-Studios#!/about">XON Studios</a>
-                    is a Tower
-                    of Hell fan-made production with 66k members at the time of writing this.
-                </p>
-                <p>
-                    <a target="_blank" href="https://www.roblox.com/groups/8098060/Fun-Games-Creation#!/about">Fun Games
-                        Creations</a> is a group with
-                    almost 10k members at the time writing this. It was fun to work with.
-                </p>
-                <p>
-                    <a target="_blank" href="https://www.roblox.com/groups/9526701/I17-Development-Hub#!/about">I17
-                        Development Hub</a> is a Half-Life 2
-                    fan-made project with some more known people, good communication, and management.
-                </p>
-                <p>
-                    <a target="_blank" href="https://www.roblox.com/groups/8613010/A-D-Productions#!/about">A&D
-                        Productions</a> is the group I
-                    and my cousin own.
-                </p>
-                <p>
-                    <a target="_blank" href="https://www.roblox.com/communities/2808906/The-Robine#!/about">The
-                        Robine</a> is also a Half-Life 2
-                    fan-made project, 350K members
-                </p>
-                <p>
-                    <a target="_blank"
-                        href="https://www.roblox.com/communities/5442437/United-Valarian-Confederation#!/about">United
-                        Valarian Confederation</a> I
-                    was commissioned to optimize their gun system
-                </p>
-                <p>
-                    <a target="_blank"
-                        href="https://www.roblox.com/communities/17049589/Federal-Republic-of-Noobia#!/about">Federal
-                        Republic of Noobia</a> A noob inspired
-                    army
-                </p>
-                <p>
-                    <a target="_blank"
-                        href="https://www.roblox.com/communities/32366337/BA-British-Army-Academy#!/about">British Army Academy</a> 
-                    The elite division, called CIU, needed its own tryout & rally place. I coded everything, such as a hardpoint system, gun system, etc.
-                </p> <br>
-
-                <strong class="strong-title">Games I Own</strong>
-                <p>
-                    <a target="_blank" href="https://www.roblox.com/games/92351086290387/Gun-Showcase">Gun Showcase</a> is a highly optimzed customizable RCL gun system 
-                </p>
-                <p>
-                    <a target="_blank" href="https://www.roblox.com/games/10021618734/UPDATE-Gods-Of-Obby">Gods of
-                        Obby</a> is an obby/parkour
-                    game programmed by me and built by my cousin.
-                </p>
-                <p>
-                    <a target="_blank"
-                        href="https://www.roblox.com/games/7305388559/ZeptorVasion-XMAS-VC">ZeptorVasion</a> is a Zombie
-                    Rush-inspired variant that I programmed, built, and UI designed. And built by my cousin.
-                </p>
-                <p>
-                    <a target="_blank" href="https://www.roblox.com/games/14587289388/Roblox-But-You-Are-Popular">Roblox
-                        But You Are Popular</a>
-                    was a project that simulates fake fans that follow you and spam fan messages.
-                </p>
-                <p>
-                    <a target="_blank"
-                        href="https://www.roblox.com/games/8210626471/Choose-Your-Power-Ability-Simulator">Choose Your
-                        Ability</a>
-                    is a superpower project where you choose between 3 elements and fight.
-                </p>
-                <p>
-                    <a target="_blank"
-                        href="https://www.roblox.com/games/5463081945/MORE-SCPs-RoFacility-SCP-A">RoFacility SCP-A</a>
-                    is an SCP-inspired variant.
-                </p>
-                <p>
-                    <a target="_blank" href="https://www.roblox.com/games/5900696535/GamePass-Find-It">Find-It</a>
-                    is a game where you need to
-                    escape a facility by finding and doing tasks. But every task also has a dark side.
-                </p>
-                <p>
-                    <a target="_blank" href="https://www.roblox.com/games/5895765243/Survive-The-Train">Survive The
-                        Train</a>
-                    is a comedy game
-                    where you need to try to get to the other side with some unexpected train parkour.
-                </p>
-                <p>
-                    <a target="_blank" href="https://www.roblox.com/games/5715871774/City-Of-Souls">City of Souls</a> is
-                    a
-                    <a target="_blank"
-                        href="https://www.roblox.com/games/8166050209/Downtown-RP-Memories">Downtown-RP</a>-inspired
-                    variant made
-                    by me and my cousin.
-                </p>
-                <p>
-                    <a target="_blank" href="https://www.roblox.com/games/4843339901/NEW-MAP-Fight-With-Might">Fight
-                        with Might</a>
-                    is the first
-                    "successful" game that I played with my friends, also a Zombie Rush variant.
-                </p>
-                <p>
-                    <a target="_blank" href="https://www.roblox.com/games/13975122579/Warfare-17-Alpha">Warfare 17</a>
-                    is an unfinished Half-life 2-inspired variant but more focused on combat. The concept was that you
-                    can choose 3 teams.
-                    Resistance:
-                    gain special abilities like healing or leading, other weapons, and vehicle hijacking. Combine: gain
-                    access
-                    to vehicles like helicopters, APCs, devices like manhaks, scanners, and more, and earn other
-                    weapons.
-                    XEN: become head crabs, zombies, antlions, and more.
-                </p>
-                <p>
-                    <a target="_blank" href="https://www.roblox.com/games/6746577947/Guns-Of-Blood">Guns of Blood</a> is
-                    a
-                    "gore" game with my first attempt at a real bullet gun system.
-                </p>
-                <strong class="strong-title">Other Projects</strong>
-                <p>
-                    <a target="_blank" href="https://omniblox-pro.pages.dev/">omniblox-pro</a>, a gaming toolkit that enhances your gameplay
-                </p>
-                <p>
-                    <a target="_blank" href="https://discord.gg/TKSEchqm7q">Cythrix Bot</a> is a bot made for a lite version of the
-                    <a target="_blank" href="https://cythrix.pages.dev/">Cythrix Software</a> which is made for secure communication 
-                </p>
-                <p>
-                    <a target="_blank" href="https://discord.gg/zVukyBvwSa">Lamarr Bot</a> is a bot made for The Robine
-                </p>
-                <p>
-                    <a target="_blank" href="https://4thtacticalbrigade.pages.dev/">4th Tactical Brigade Website</a> is a website made for a clanning division
-                </p>
-                <p>
-                    <a target="_blank" href="https://appel-man.github.io/Cybersecurity-Guide/">Cybersecurity Guide</a> is a guide made by me on how to stay safe online
-                </p>
-                <p>
-                    Countless other private website, bots, games, software, etc that's hidden
-                </p>
-            </section>
-        </div>
-        <div class="wrapper-border small-wrapper-border">
-            <section class="section faq-list">
-                <span class="hash-span" id="faq"> </span>
-                <h1 class="center">FREQUENTLY ASKED QUESTIONS</h1>
-                <br> <br>
-
-                <div class="faq-item">
-                    <strong class="strong-title">What services do you provide?</strong>
-                    <p>
-                        I can program you whole Roblox games, programs & scripts, and static websites.
-                    </p>
-                </div>
-
-                <div class="faq-item">
-                    <strong class="strong-title">What can you make on Roblox?</strong>
-                    <p>
-                        I can make almost everything as long as it doesn't come to these anime effects or math-heavy
-                        algorithms. Some common
-                        examples are an advanced TPS (Third Person Shooter) gun system with real bullets fully
-                        optimized,
-                        Round systems,
-                        menus, complex NPCs, and more.
-                    </p>
-                </div>
-
-                <div class="faq-item">
-                    <strong class="strong-title">What is your time zone?</strong>
-                    <p>
-                        I live in Belgium so my timezone is CEST/GMT+1. The time for me currently is
-                        <a target="_blank" href="https://www.google.com/search?q=cest+time">this</a>.
-                    </p>
-                </div>
-
-                <div class="faq-item">
-                    <strong class="strong-title">When are you available?</strong>
-                    <p>
-                        I can work almost every week. However, you can
-                        contact me 24/7.
-                    </p>
-                </div>
-
-                <div class="faq-item">
-                    <strong class="strong-title">How much do you charge?</strong>
-                    <p>
-                        You might not like the answer and heard it a lot, but it depends on the task. There isn't a "one
-                        price for all"
-                        thing. But I can give you a good representation. The lowest I generally go is 10 euros for a
-                        task
-                        that takes
-                        less than an hour, and 100 euros that takes two days. It also depends on the complexity, a
-                        one-hour
-                        task
-                        can cost more than usual.
-                    </p>
-                </div>
-
-                <div class="faq-item">
-                    <strong class="strong-title">What payment method do you accept?</strong>
-                    <p>
-                        I only accept euros through <a target="_blank" href="https://www.paypal.com/">PayPal</a> per
-                        task.
-                        If
-                        you can not
-                        pay with euro's, then I do accept Robux but 3 times more. I do not accept percentages.
-                    </p>
-                </div>
-
-                <div class="faq-item">
-                    <strong class="strong-title">Why do you only accept PayPal?</strong>
-                    <p>
-                        The reason is that I can't do anything with Robux. It's just a virtual currency that you can
-                        only
-                        do one
-                        thing with, kind of like a gift card for Walmart. I am not a child anymore and have a life in
-                        the
-                        real
-                        world. I am trying to make this a semi-job.
-                    </p>
-                </div>
-
-                <div class="faq-item">
-                    <strong class="strong-title">How does the process work?</strong>
-                    <p>
-                        So when you contact me, I will reply ASAP and maybe ask you some questions. If you need a
-                        script,
-                        please be as clear
-                        as possible and explain every detail. I do not add things up that I don't think you
-                        asked/needed. We
-                        will
-                        negotiate the price beforehand and once everything is ready I start on the project. I am not a
-                        GUI
-                        designer
-                        nor a builder which means I don't make them. If I am missing elements then I add them myself but
-                        don't expect
-                        great results then.
-                    </p>
-                </div>
-
-                <div class="faq-item">
-                    <strong class="strong-title">How can I contact you?</strong>
-                    <p>
-                        You can contact me on Discord, my user is <a
-                            href="https://discord.com/users/458641461743845397">phylixius</a>.
-                    </p>
-                </div>
-            </section>
-        </div>
+    <div class="tab-panel" role="tabpanel" id="panel-groups" aria-labelledby="tab-groups" data-label="Groups">
+      <h3 class="sr-only">Groups</h3>
+      <ul class="rows prose" data-pending>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/groups/3080614/Project-Calling#!/about"><span class="row-title">The Grand Clone Army</span></a><p class="row-desc">used to have over 100k members but changed its subject multiple times.</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/groups/9895654/XON-Studios#!/about"><span class="row-title">XON Studios</span></a><p class="row-desc">is a Tower of Hell fan-made production with 66k members at the time of writing this.</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/groups/8098060/Fun-Games-Creation#!/about"><span class="row-title">Fun Games Creations</span></a><p class="row-desc">is a group with almost 10k members at the time writing this. It was fun to work with.</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/groups/9526701/I17-Development-Hub#!/about"><span class="row-title">I17 Development Hub</span></a><p class="row-desc">is a Half-Life 2 fan-made project with some more known people, good communication, and management.</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/groups/8613010/A-D-Productions#!/about"><span class="row-title">A&amp;D Productions</span></a><p class="row-desc">is the group I and my cousin own.</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/communities/2808906/The-Robine#!/about"><span class="row-title">The Robine</span></a><p class="row-desc">is also a Half-Life 2 fan-made project, 350K members</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/communities/5442437/United-Valarian-Confederation#!/about"><span class="row-title">United Valarian Confederation</span></a><p class="row-desc">I was commissioned to optimize their gun system</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/communities/17049589/Federal-Republic-of-Noobia#!/about"><span class="row-title">Federal Republic of Noobia</span></a><p class="row-desc">A noob inspired army</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/communities/32366337/BA-British-Army-Academy#!/about"><span class="row-title">British Army Academy</span></a><p class="row-desc">The elite division, called CIU, needed its own tryout &amp; rally place. I coded everything, such as a hardpoint system, gun system, etc.</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+      </ul>
     </div>
 
-    <div class="footer-wrapper-border">
-        <footer class="background-color2">
-            <ul class="menu">
-                <li>© Phylixius. All rights reserved.</li>
-                <li>Designed by Phylixius</li>
-            </ul>
-        </footer>
+    <div class="tab-panel" role="tabpanel" id="panel-games" aria-labelledby="tab-games" data-label="Games I Own">
+      <h3 class="sr-only">Games I Own</h3>
+      <ul class="rows prose" data-pending>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/games/92351086290387/Gun-Showcase"><span class="row-title">Gun Showcase</span></a><p class="row-desc">is a highly optimzed customizable RCL gun system</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/games/10021618734/UPDATE-Gods-Of-Obby"><span class="row-title">Gods of Obby</span></a><p class="row-desc">is an obby/parkour game programmed by me and built by my cousin.</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/games/7305388559/ZeptorVasion-XMAS-VC"><span class="row-title">ZeptorVasion</span></a><p class="row-desc">is a Zombie Rush-inspired variant that I programmed, built, and UI designed. And built by my cousin.</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/games/14587289388/Roblox-But-You-Are-Popular"><span class="row-title">Roblox But You Are Popular</span></a><p class="row-desc">was a project that simulates fake fans that follow you and spam fan messages.</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/games/8210626471/Choose-Your-Power-Ability-Simulator"><span class="row-title">Choose Your Ability</span></a><p class="row-desc">is a superpower project where you choose between 3 elements and fight.</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/games/5463081945/MORE-SCPs-RoFacility-SCP-A"><span class="row-title">RoFacility SCP-A</span></a><p class="row-desc">is an SCP-inspired variant.</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/games/5900696535/GamePass-Find-It"><span class="row-title">Find-It</span></a><p class="row-desc">is a game where you need to escape a facility by finding and doing tasks. But every task also has a dark side.</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/games/5895765243/Survive-The-Train"><span class="row-title">Survive The Train</span></a><p class="row-desc">is a comedy game where you need to try to get to the other side with some unexpected train parkour.</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/games/5715871774/City-Of-Souls"><span class="row-title">City of Souls</span></a><p class="row-desc">is a <a href="https://www.roblox.com/games/8166050209/Downtown-RP-Memories">Downtown-RP</a>-inspired variant made by me and my cousin.</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/games/4843339901/NEW-MAP-Fight-With-Might"><span class="row-title">Fight with Might</span></a><p class="row-desc">is the first "successful" game that I played with my friends, also a Zombie Rush variant.</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/games/13975122579/Warfare-17-Alpha"><span class="row-title">Warfare 17</span></a><div class="row-desc"><p style="margin:0">is an unfinished Half-life 2-inspired variant but more focused on combat. The concept was that you can choose 3 teams.</p><ul class="teams"><li><b>Resistance:</b> gain special abilities like healing or leading, other weapons, and vehicle hijacking.</li><li><b>Combine:</b> gain access to vehicles like helicopters, APCs, devices like manhaks, scanners, and more, and earn other weapons.</li><li><b>XEN:</b> become head crabs, zombies, antlions, and more.</li></ul></div><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://www.roblox.com/games/6746577947/Guns-Of-Blood"><span class="row-title">Guns of Blood</span></a><p class="row-desc">is a "gore" game with my first attempt at a real bullet gun system.</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+      </ul>
     </div>
 
-    <script>
-        // Mobile Navigation Toggle
-        const hamburger = document.getElementById('hamburger-btn');
-        const nav = document.getElementById('navigator');
-        const navLinks = document.querySelectorAll('.navigator-element');
+    <div class="tab-panel" role="tabpanel" id="panel-other" aria-labelledby="tab-other" data-label="Other Projects">
+      <h3 class="sr-only">Other Projects</h3>
+      <ul class="rows prose" data-pending>
+        <li class="row"><a class="row-link" href="https://omniblox-pro.pages.dev/"><span class="row-title">omniblox-pro</span></a><p class="row-desc">a gaming toolkit that enhances your gameplay</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://discord.gg/TKSEchqm7q"><span class="row-title">Cythrix Bot</span></a><p class="row-desc">is a bot made for a lite version of the <a href="https://cythrix.pages.dev/">Cythrix Software</a> which is made for secure communication</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://discord.gg/zVukyBvwSa"><span class="row-title">Lamarr Bot</span></a><p class="row-desc">is a bot made for The Robine</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://4thtacticalbrigade.pages.dev/"><span class="row-title">4th Tactical Brigade Website</span></a><p class="row-desc">is a website made for a clanning division</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row"><a class="row-link" href="https://appel-man.github.io/Cybersecurity-Guide/"><span class="row-title">Cybersecurity Guide</span></a><p class="row-desc">is a guide made by me on how to stay safe online</p><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></li>
+        <li class="row row-private"><span class="row-title">Countless other private website, bots, games, software, etc that's hidden</span><span class="row-desc" aria-hidden="true"></span><span class="row-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-        hamburger.addEventListener('click', () => {
-            nav.classList.toggle('active');
-        });
+<!-- ======================================================= FAQ -->
+<section class="section faq" id="faq" aria-labelledby="faq-title">
+  <div class="container split">
+    <div class="sticky">
+      <h2 class="h2 reveal-h" id="faq-title">Frequently asked questions</h2>
+    </div>
+    <ul class="acc prose">
+      <li class="acc-item is-open">
+        <h3 style="margin:0"><button class="acc-btn" type="button" aria-expanded="true" aria-controls="faq-1" id="faq-q1">What services do you provide?<span class="acc-icon" aria-hidden="true"></span></button></h3>
+        <div class="acc-panel" id="faq-1" role="region" aria-labelledby="faq-q1"><div><p>I can program you whole Roblox games, programs &amp; scripts, and static websites.</p></div></div>
+      </li>
+      <li class="acc-item">
+        <h3 style="margin:0"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-q2">What can you make on Roblox?<span class="acc-icon" aria-hidden="true"></span></button></h3>
+        <div class="acc-panel" id="faq-2" role="region" aria-labelledby="faq-q2"><div><p>I can make almost everything as long as it doesn't come to these anime effects or math-heavy algorithms. Some common examples are an advanced TPS (Third Person Shooter) gun system with real bullets fully optimized, Round systems, menus, complex NPCs, and more.</p></div></div>
+      </li>
+      <li class="acc-item">
+        <h3 style="margin:0"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-q3">What is your time zone?<span class="acc-icon" aria-hidden="true"></span></button></h3>
+        <div class="acc-panel" id="faq-3" role="region" aria-labelledby="faq-q3"><div><p>I live in Belgium so my timezone is CEST/GMT+1. The time for me currently is <a class="clock" href="https://www.google.com/search?q=cest+time" data-clock>this</a>.</p></div></div>
+      </li>
+      <li class="acc-item">
+        <h3 style="margin:0"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-q4">When are you available?<span class="acc-icon" aria-hidden="true"></span></button></h3>
+        <div class="acc-panel" id="faq-4" role="region" aria-labelledby="faq-q4"><div><p>I can work almost every week. However, you can contact me 24/7.</p></div></div>
+      </li>
+      <li class="acc-item">
+        <h3 style="margin:0"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-q5">How much do you charge?<span class="acc-icon" aria-hidden="true"></span></button></h3>
+        <div class="acc-panel" id="faq-5" role="region" aria-labelledby="faq-q5"><div><p>You might not like the answer and heard it a lot, but it depends on the task. There isn't a "one price for all" thing. But I can give you a good representation. The lowest I generally go is 10 euros for a task that takes less than an hour, and 100 euros that takes two days. It also depends on the complexity, a one-hour task can cost more than usual.</p></div></div>
+      </li>
+      <li class="acc-item">
+        <h3 style="margin:0"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-q6">What payment method do you accept?<span class="acc-icon" aria-hidden="true"></span></button></h3>
+        <div class="acc-panel" id="faq-6" role="region" aria-labelledby="faq-q6"><div><p>I only accept euros through <a href="https://www.paypal.com/">PayPal</a> per task. If you can not pay with euro's, then I do accept Robux but 3 times more. I do not accept percentages.</p></div></div>
+      </li>
+      <li class="acc-item">
+        <h3 style="margin:0"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-7" id="faq-q7">Why do you only accept PayPal?<span class="acc-icon" aria-hidden="true"></span></button></h3>
+        <div class="acc-panel" id="faq-7" role="region" aria-labelledby="faq-q7"><div><p>The reason is that I can't do anything with Robux. It's just a virtual currency that you can only do one thing with, kind of like a gift card for Walmart. I am not a child anymore and have a life in the real world. I am trying to make this a semi-job.</p></div></div>
+      </li>
+      <li class="acc-item">
+        <h3 style="margin:0"><button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-8" id="faq-q8">How does the process work?<span class="acc-icon" aria-hidden="true"></span></button></h3>
+        <div class="acc-panel" id="faq-8" role="region" aria-labelledby="faq-q8"><div><p>So when you contact me, I will reply ASAP and maybe ask you some questions. If you need a script, please be as clear as possible and explain every detail. I do not add things up that I don't think you asked/needed. We will negotiate the price beforehand and once everything is ready I start on the project. I am not a GUI designer nor a builder which means I don't make them. If I am missing elements then I add them myself but don't expect great results then.</p></div></div>
+      </li>
+    </ul>
+  </div>
+</section>
 
-        navLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                nav.classList.remove('active');
-            });
-        });
+<!-- ======================================================= Contact -->
+<section class="section contact" id="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <div class="crate">
+      <svg class="crate-grain" aria-hidden="true" focusable="false">
+        <filter id="woodgrain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.0022 0.042" numOctaves="4" seed="11" result="noise"/>
+          <feColorMatrix in="noise" type="matrix" values="0 0 0 0 .55  0 0 0 0 .35  0 0 0 0 .18  1.7 0 0 0 -.4" result="tint"/>
+          <feComponentTransfer in="tint">
+            <feFuncA type="table" tableValues="0 .34 .05 .38 .02 .32 .06 .4 .02 .3 0"/>
+          </feComponentTransfer>
+        </filter>
+        <rect width="100%" height="100%" filter="url(#woodgrain)"/>
+      </svg>
+      <h2 class="reveal-h" id="contact-title">How can I contact you?</h2>
+      <p class="crate-text prose">You can contact me on Discord, my user is <a href="https://discord.com/users/458641461743845397"><strong>phylixius</strong></a>.</p>
+      <p class="crate-name" aria-hidden="true" data-fit-grow><span>Phylixius</span></p>
+      <div class="crate-actions">
+        <button class="btn btn-primary magnetic" type="button" data-copy="phylixius" data-cursor="Copy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>
+          Copy username
+        </button>
+        <a class="btn btn-ghost magnetic" href="https://discord.com/users/458641461743845397">Open Discord profile</a>
+      </div>
+    </div>
+  </div>
+</section>
 
-        // Scroll Animation Observer
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: "0px 0px -50px 0px"
-        };
+</main>
 
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                }
-            });
-        }, observerOptions);
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>© Phylixius. All rights reserved.</p>
+    <p>Designed by Phylixius.</p>
+    <button class="to-top" type="button" data-top>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      Back to top
+    </button>
+  </div>
+</footer>
 
-        document.querySelectorAll('.section').forEach(section => {
-            observer.observe(section);
-        });
+<!-- ======================================================= Overlays -->
+<div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Search the portfolio" hidden>
+  <div class="palette-backdrop" data-palette-close></div>
+  <div class="palette-box">
+    <div class="palette-field">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input class="palette-input" id="palette-input" type="search" placeholder="Search sections, samples and actions" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list">
+    </div>
+    <ul class="palette-list" id="palette-list" role="listbox" aria-label="Results" data-lenis-prevent></ul>
+    <div class="palette-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span><span><kbd>Esc</kbd> to close</span></div>
+  </div>
+</div>
 
-        // Network Node Background Animation
-        const canvas = document.getElementById('bg-canvas');
-        const ctx = canvas.getContext('2d');
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-        let width, height;
-        let particles = [];
+<div class="cursor" aria-hidden="true">
+  <div class="cursor-ring">
+    <div class="cursor-ring-in"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="14"/><path d="M22 1v9M22 34v9M1 22h9M34 22h9"/></svg></div>
+    <span class="cursor-label"></span>
+  </div>
+  <div class="cursor-dot"></div>
+</div>
 
-        // Configuration
-        const particleCount = 60;
-        const connectionDistance = 150;
-        const primaryColor = 'rgba(255, 128, 0, 0.8)';
-        const secondaryColor = 'rgba(190, 158, 81, 0.3)';
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  'use strict';
 
-        function resize() {
-            width = canvas.width = window.innerWidth;
-            height = canvas.height = window.innerHeight;
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+  var doc = document.documentElement;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var isMac = /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent);
+  var DISCORD_URL = 'https://discord.com/users/458641461743845397';
+  var clamp = function (v, a, b) { return Math.min(b, Math.max(a, v)); };
+  var lerp = function (a, b, t) { return a + (b - a) * t; };
+  var host = function (href) { try { return new URL(href).hostname.replace(/^www\./, ''); } catch (e) { return ''; } };
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  /* ------------------------------------------------------------ basics */
+  $$('a[href^="http"]').forEach(function (a) { a.target = '_blank'; a.rel = 'noopener noreferrer'; });
+  $$('[data-kbd]').forEach(function (k) { k.textContent = isMac ? '⌘K' : 'Ctrl K'; });
+
+  var nameEl = $('.name');
+  if (nameEl) {
+    var txt = nameEl.textContent.trim();
+    nameEl.setAttribute('aria-label', txt);
+    nameEl.innerHTML = '<span class="line" aria-hidden="true">' +
+      txt.split('').map(function (c, i) { return '<span class="ch" style="--i:' + i + '">' + esc(c) + '</span>'; }).join('') +
+      '</span>';
+  }
+
+  /* ------------------------------------------------------------ smooth scroll */
+  var lenis = null;
+  if (!reduce && typeof window.Lenis === 'function') {
+    try { lenis = new window.Lenis({ lerp: 0.09, smoothWheel: true, autoRaf: true }); } catch (e) { lenis = null; }
+  }
+  var navEl = $('#nav');
+  var navH = function () { return navEl ? navEl.offsetHeight : 0; };
+
+  function scrollToTarget(target) {
+    var el = null;
+    if (typeof target === 'string') {
+      if (target !== '#' && target !== '#intro' && target !== '#top') {
+        try { el = document.querySelector(target); } catch (e) { el = null; }
+        if (!el) return;
+      }
+    } else if (target && target.nodeType === 1) { el = target; }
+    var offset = el ? -(navH() + 20) : 0;
+    if (lenis) {
+      lenis.scrollTo(el || 0, { offset: offset, duration: 1.35, easing: function (t) { return 1 - Math.pow(1 - t, 4); } });
+    } else {
+      var y = el ? el.getBoundingClientRect().top + window.scrollY + offset : 0;
+      window.scrollTo({ top: y, behavior: reduce ? 'auto' : 'smooth' });
+    }
+    if (el) {
+      if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1');
+      el.focus({ preventScroll: true });
+    }
+  }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var href = a.getAttribute('href');
+    e.preventDefault();
+    closeMenu();
+    scrollToTarget(href);
+    if (href.length > 1 && history.replaceState) history.replaceState(null, '', href === '#intro' ? location.pathname + location.search : href);
+  });
+  $$('[data-top]').forEach(function (b) { b.addEventListener('click', function () { scrollToTarget('#intro'); }); });
+
+  /* ------------------------------------------------------------ nav state */
+  var brandProg = $$('.brand-mark .prog');
+  var lastY = 0;
+  var menuOpen = false, paletteOpen = false;
+
+  function onScroll() {
+    var y = lenis ? lenis.scroll : window.scrollY;
+    if (navEl) {
+      navEl.classList.toggle('is-scrolled', y > 24);
+      var delta = y - lastY;
+      if (!menuOpen && !paletteOpen && Math.abs(delta) > 4) {
+        navEl.classList.toggle('is-hidden', delta > 0 && y > window.innerHeight * 0.7);
+      }
+      if (y < 40) navEl.classList.remove('is-hidden');
+    }
+    lastY = y;
+    var max = doc.scrollHeight - window.innerHeight;
+    var p = max > 0 ? clamp(y / max, 0, 1) : 0;
+    brandProg.forEach(function (path) { path.style.setProperty('--dash', (1 - p).toFixed(4)); });
+    updateTrail();
+  }
+  var ticking = false;
+  if (lenis) lenis.on('scroll', onScroll);
+  else window.addEventListener('scroll', function () {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () { ticking = false; onScroll(); });
+  }, { passive: true });
+
+  /* Active section indicator */
+  var navLinks = $$('.nav-links a');
+  var indicator = $('.nav-indicator');
+  var activeId = 'intro';
+  function setActive(id) {
+    activeId = id;
+    var found = null;
+    navLinks.forEach(function (a) {
+      var on = a.getAttribute('href') === '#' + id;
+      if (on) { a.setAttribute('aria-current', 'true'); found = a; } else a.removeAttribute('aria-current');
+    });
+    if (!indicator) return;
+    if (found && found.offsetWidth) {
+      indicator.style.width = (found.offsetWidth - 28) + 'px';
+      indicator.style.transform = 'translateX(' + (found.offsetLeft + 14) + 'px)';
+      indicator.style.opacity = '1';
+    } else indicator.style.opacity = '0';
+  }
+  if ('IntersectionObserver' in window) {
+    var secIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) setActive(en.target.id); });
+    }, { rootMargin: '-45% 0px -54% 0px' });
+    ['intro', 'about', 'samples', 'faq', 'contact'].forEach(function (id) { var s = document.getElementById(id); if (s) secIO.observe(s); });
+  }
+
+  /* ------------------------------------------------------------ mobile menu */
+  var menuBtn = $('.menu-btn'), menu = $('#menu');
+  function openMenu() {
+    if (!menu) return;
+    menuOpen = true;
+    menu.classList.add('is-open'); menu.removeAttribute('inert');
+    menuBtn.setAttribute('aria-expanded', 'true');
+    doc.classList.add('menu-open');
+    navEl.classList.remove('is-hidden');
+    if (lenis) lenis.stop();
+    setTimeout(function () { var f = $('a', menu); if (f) f.focus({ preventScroll: true }); }, 380);
+  }
+  function closeMenu() {
+    if (!menuOpen) return;
+    menuOpen = false;
+    menu.classList.remove('is-open'); menu.setAttribute('inert', '');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    doc.classList.remove('menu-open');
+    if (lenis) lenis.start();
+  }
+  if (menuBtn) menuBtn.addEventListener('click', function () { if (menuOpen) { closeMenu(); menuBtn.focus(); } else openMenu(); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 860) closeMenu(); });
+
+  /* ------------------------------------------------------------ hero: antler network */
+  var heroApi = (function () {
+    var hero = $('.hero'), canvas = $('.hero-canvas'), wrap = $('.avatar-wrap'), avatar = $('.avatar');
+    if (!hero || !canvas || !wrap || !canvas.getContext) return null;
+    var ctx = canvas.getContext('2d');
+    var layer = document.createElement('canvas'), lctx = layer.getContext('2d');
+    var W = 0, H = 0, dpr = 1, S = 100, root = { x: 0, y: 0 };
+    var segs = [], nodes = [], leaves = [], maxD = 1;
+    var growT0 = null, grown = reduce, running = false, inView = true, raf = 0, last = 0, nextSpawn = 0;
+    var packets = [], pulses = [];
+    var m = { x: -1e4, y: -1e4, on: false, ox: 0, oy: 0, rx: 0, ry: 0 };
+
+    var glow = document.createElement('canvas');
+    glow.width = glow.height = 64;
+    (function () {
+      var g = glow.getContext('2d'), gr = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+      gr.addColorStop(0, 'rgba(242,194,124,.95)');
+      gr.addColorStop(0.25, 'rgba(227,168,87,.42)');
+      gr.addColorStop(1, 'rgba(227,168,87,0)');
+      g.fillStyle = gr; g.fillRect(0, 0, 64, 64);
+    })();
+
+    function rng(seed) {
+      return function () {
+        seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+        var t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+        t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+        return ((t ^ t >>> 14) >>> 0) / 4294967296;
+      };
+    }
+
+    /* Builds one antler (right side) as a tree of polylines, then mirrors it. */
+    function build() {
+      var R = rng(17), right = [];
+      function grow(x, y, ang, len, depth, curve, parent, attach, d0) {
+        var n = Math.max(4, Math.round(len / Math.max(5, S * 0.025)));
+        var step = len / n, a = ang, d = d0;
+        var pts = [{ x: x, y: y, d: d0, a: a }];
+        for (var i = 1; i <= n; i++) {
+          a += curve / n + (R() - 0.5) * 0.06;
+          x += Math.cos(a) * step; y += Math.sin(a) * step; d += step;
+          pts.push({ x: x, y: y, d: d, a: a });
         }
-
-        window.addEventListener('resize', resize);
-        resize();
-
-        class Particle {
-            constructor() {
-                this.x = Math.random() * width;
-                this.y = Math.random() * height;
-                this.vx = (Math.random() - 0.5) * 0.5;
-                this.vy = (Math.random() - 0.5) * 0.5;
-                this.size = Math.random() * 2 + 1;
-            }
-
-            update() {
-                this.x += this.vx;
-                this.y += this.vy;
-
-                // Bounce off edges
-                if (this.x < 0 || this.x > width) this.vx *= -1;
-                if (this.y < 0 || this.y > height) this.vy *= -1;
-            }
-
-            draw() {
-                ctx.beginPath();
-                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                ctx.fillStyle = primaryColor;
-                ctx.fill();
-            }
+        var seg = { pts: pts, depth: depth, parent: parent, attach: attach, leaf: true };
+        right.push(seg);
+        return seg;
+      }
+      var beamLen = S * 1.16;
+      var beam = grow(root.x, root.y, -0.25, beamLen, 0, -0.85, null, 0, 0);
+      beam.leaf = false;
+      var bp = beam.pts, bn = bp.length - 1;
+      /* [position on beam, angle, length factor, chance of a side tine] */
+      [[0.14, -1.95, 0.27, 0.35], [0.38, -1.48, 0.33, 0.65], [0.6, -1.28, 0.3, 0.6], [0.8, -0.72, 0.24, 0.45]].forEach(function (t) {
+        var i = Math.round(t[0] * bn), p = bp[i];
+        var tine = grow(p.x, p.y, t[1] + (R() - 0.5) * 0.15, beamLen * t[2] * (0.9 + R() * 0.2), 1, -0.35, beam, i, p.d);
+        if (R() < t[3]) {
+          var tp = tine.pts, j = Math.min(tp.length - 1, Math.round(tp.length * (0.5 + R() * 0.2))), q = tp[j];
+          grow(q.x, q.y, q.a + (R() < 0.5 ? -0.62 : 0.55), beamLen * t[2] * 0.42, 2, -0.2, tine, j, q.d);
         }
+      });
+      var e = bp[bn];
+      grow(e.x, e.y, e.a - 0.42, beamLen * 0.2, 1, -0.2, beam, bn, e.d);
+      grow(e.x, e.y, e.a + 0.45, beamLen * 0.17, 1, 0.15, beam, bn, e.d);
 
-        function initParticles() {
-            particles = [];
-            for (let i = 0; i < particleCount; i++) {
-                particles.push(new Particle());
-            }
+      var mirror = right.map(function (s) {
+        return { pts: s.pts.map(function (p) { return { x: 2 * root.x - p.x, y: p.y, d: p.d }; }), depth: s.depth, parent: s.parent, attach: s.attach, leaf: s.leaf };
+      });
+      mirror.forEach(function (s) { if (s.parent) s.parent = mirror[right.indexOf(s.parent)]; });
+      segs = right.concat(mirror);
+
+      nodes = []; leaves = [];
+      var seen = {};
+      segs.forEach(function (s) {
+        if (s.parent) {
+          var j = s.parent.pts[s.attach], key = Math.round(j.x) + ':' + Math.round(j.y);
+          if (!seen[key]) { seen[key] = 1; nodes.push({ x: j.x, y: j.y, d: j.d, leaf: false }); }
         }
-
-        function animate() {
-            ctx.clearRect(0, 0, width, height);
-
-            // Update and draw particles
-            particles.forEach(p => {
-                p.update();
-                p.draw();
-            });
-
-            // Draw connections
-            for (let i = 0; i < particles.length; i++) {
-                for (let j = i + 1; j < particles.length; j++) {
-                    const dx = particles[i].x - particles[j].x;
-                    const dy = particles[i].y - particles[j].y;
-                    const dist = Math.sqrt(dx * dx + dy * dy);
-
-                    if (dist < connectionDistance) {
-                        ctx.beginPath();
-                        ctx.strokeStyle = `rgba(255, 128, 0, ${1 - dist / connectionDistance})`;
-                        ctx.lineWidth = 0.5;
-                        ctx.moveTo(particles[i].x, particles[i].y);
-                        ctx.lineTo(particles[j].x, particles[j].y);
-                        ctx.stroke();
-                    }
-                }
-            }
-
-            requestAnimationFrame(animate);
+        if (s.leaf) {
+          var l = s.pts[s.pts.length - 1], leaf = { x: l.x, y: l.y, d: l.d, leaf: true, seg: s };
+          nodes.push(leaf); leaves.push(leaf);
         }
+      });
+      function pathTo(s) { return s.parent ? pathTo(s.parent).slice(0, s.attach + 1).concat(s.pts.slice(1)) : s.pts; }
+      leaves.forEach(function (l) { l.path = pathTo(l.seg); l.end = l.path[l.path.length - 1].d; });
+      maxD = 1;
+      segs.forEach(function (s) { maxD = Math.max(maxD, s.pts[s.pts.length - 1].d); });
+    }
 
-        initParticles();
-        animate();
-    </script>
+    function drawTree(c, limit) {
+      c.lineCap = 'round'; c.lineJoin = 'round';
+      segs.forEach(function (s) {
+        var p = s.pts;
+        if (p[0].d > limit) return;
+        c.beginPath(); c.moveTo(p[0].x, p[0].y);
+        for (var i = 1; i < p.length; i++) {
+          if (p[i].d <= limit) c.lineTo(p[i].x, p[i].y);
+          else { var k = (limit - p[i - 1].d) / (p[i].d - p[i - 1].d); c.lineTo(lerp(p[i - 1].x, p[i].x, k), lerp(p[i - 1].y, p[i].y, k)); break; }
+        }
+        c.strokeStyle = s.depth === 0 ? 'rgba(227,168,87,.44)' : s.depth === 1 ? 'rgba(227,168,87,.33)' : 'rgba(227,168,87,.24)';
+        c.lineWidth = s.depth === 0 ? 2 : s.depth === 1 ? 1.4 : 1;
+        c.stroke();
+      });
+      nodes.forEach(function (n) {
+        if (n.d > limit) return;
+        if (n.leaf) {
+          c.beginPath(); c.arc(n.x, n.y, 3.6, 0, Math.PI * 2);
+          c.strokeStyle = 'rgba(243,231,208,.5)'; c.lineWidth = 1; c.stroke();
+          c.beginPath(); c.arc(n.x, n.y, 1.4, 0, Math.PI * 2);
+          c.fillStyle = 'rgba(242,194,124,.95)'; c.fill();
+        } else {
+          c.beginPath(); c.arc(n.x, n.y, 2.3, 0, Math.PI * 2);
+          c.fillStyle = 'rgba(243,231,208,.62)'; c.fill();
+        }
+      });
+    }
+
+    function pointAt(path, s) {
+      var hi = path.length - 1, lo = 0;
+      if (s <= 0) return path[0];
+      if (s >= path[hi].d) return path[hi];
+      while (hi - lo > 1) { var mid = (lo + hi) >> 1; if (path[mid].d < s) lo = mid; else hi = mid; }
+      var a = path[lo], b = path[hi], k = (s - a.d) / (b.d - a.d);
+      return { x: lerp(a.x, b.x, k), y: lerp(a.y, b.y, k) };
+    }
+    function strokeRange(path, s0, s1) {
+      var a = pointAt(path, s0), b = pointAt(path, s1);
+      ctx.beginPath(); ctx.moveTo(a.x, a.y);
+      for (var i = 0; i < path.length; i++) if (path[i].d > s0 && path[i].d < s1) ctx.lineTo(path[i].x, path[i].y);
+      ctx.lineTo(b.x, b.y); ctx.stroke();
+    }
+    function spawn(n) {
+      for (var i = 0; i < (n || 1); i++) {
+        var l = leaves[(Math.random() * leaves.length) | 0];
+        if (!l) return;
+        packets.push({ path: l.path, end: l.end, s: 0, v: S * (0.8 + Math.random() * 0.6) });
+      }
+    }
+
+    function layout() {
+      var hr = hero.getBoundingClientRect(), ar = wrap.getBoundingClientRect(), size = wrap.offsetWidth;
+      W = hr.width; H = hr.height;
+      if (!W || !H) return;
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = layer.width = Math.round(W * dpr);
+      canvas.height = layer.height = Math.round(H * dpr);
+      var cx = ar.left + ar.width / 2 - hr.left, cy = ar.top + ar.height / 2 - hr.top;
+      root = { x: cx - 0.01 * size, y: cy - 0.17 * size }; /* behind the antlers of the avatar */
+      S = size * 0.68;
+      packets.length = 0; pulses.length = 0;
+      build();
+      lctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      lctx.clearRect(0, 0, W, H);
+      drawTree(lctx, Infinity);
+      if (!running) paintStatic();
+    }
+    function paintStatic() {
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, W, H);
+      if (grown) ctx.drawImage(layer, 0, 0, W, H);
+    }
+
+    function frame(t, dt) {
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, W, H);
+      var tx = m.on ? (m.x / W - 0.5) * -18 : 0, ty = m.on ? (m.y / H - 0.5) * -12 : 0;
+      m.ox = lerp(m.ox, tx, 0.06); m.oy = lerp(m.oy, ty, 0.06);
+      ctx.translate(m.ox, m.oy);
+
+      if (!grown) {
+        if (growT0 === null || t < growT0) return tilt();
+        var k = clamp((t - growT0) / 2100, 0, 1);
+        drawTree(ctx, (1 - Math.pow(1 - k, 3)) * maxD);
+        if (k >= 1) { grown = true; nextSpawn = t + 300; }
+      } else {
+        ctx.drawImage(layer, 0, 0, W, H);
+      }
+
+      if (grown) {
+        if (t > nextSpawn && packets.length < 7) { spawn(1); nextSpawn = t + 550 + Math.random() * 950; }
+        ctx.lineCap = 'round';
+        for (var i = packets.length - 1; i >= 0; i--) {
+          var pk = packets[i];
+          pk.s += pk.v * dt;
+          if (pk.s >= pk.end) {
+            var endPt = pk.path[pk.path.length - 1];
+            pulses.push({ x: endPt.x, y: endPt.y, t0: t });
+            packets.splice(i, 1);
+            continue;
+          }
+          ctx.strokeStyle = 'rgba(242,194,124,.85)'; ctx.lineWidth = 2;
+          strokeRange(pk.path, Math.max(0, pk.s - S * 0.12), pk.s);
+          var hp = pointAt(pk.path, pk.s);
+          ctx.globalAlpha = 0.9; ctx.drawImage(glow, hp.x - 11, hp.y - 11, 22, 22); ctx.globalAlpha = 1;
+          ctx.beginPath(); ctx.arc(hp.x, hp.y, 1.8, 0, Math.PI * 2); ctx.fillStyle = '#f3e7d0'; ctx.fill();
+        }
+        for (var j = pulses.length - 1; j >= 0; j--) {
+          var pu = pulses[j], q = (t - pu.t0) / 850;
+          if (q >= 1) { pulses.splice(j, 1); continue; }
+          ctx.beginPath(); ctx.arc(pu.x, pu.y, 3.6 + q * 18, 0, Math.PI * 2);
+          ctx.strokeStyle = 'rgba(242,194,124,' + (0.75 * (1 - q)).toFixed(3) + ')'; ctx.lineWidth = 1; ctx.stroke();
+          ctx.globalAlpha = 1 - q; ctx.drawImage(glow, pu.x - 14, pu.y - 14, 28, 28); ctx.globalAlpha = 1;
+        }
+        if (m.on) {
+          var mx = m.x - m.ox, my = m.y - m.oy, best = null, bd = 1e9;
+          nodes.forEach(function (n) {
+            var d = Math.hypot(n.x - mx, n.y - my);
+            if (d < 150) {
+              var f = 1 - d / 150, sz = 24 + f * 20;
+              ctx.globalAlpha = f * 0.9; ctx.drawImage(glow, n.x - sz / 2, n.y - sz / 2, sz, sz);
+            }
+            if (d < bd) { bd = d; best = n; }
+          });
+          ctx.globalAlpha = 1;
+          if (best && bd < 190) {
+            var a = 1 - bd / 190;
+            ctx.setLineDash([3, 5]); ctx.lineDashOffset = -t * 0.03;
+            ctx.strokeStyle = 'rgba(242,194,124,' + (0.6 * a).toFixed(3) + ')'; ctx.lineWidth = 1;
+            ctx.beginPath(); ctx.moveTo(best.x, best.y); ctx.lineTo(mx, my); ctx.stroke();
+            ctx.setLineDash([]);
+            ctx.beginPath(); ctx.arc(best.x, best.y, 7 + 1.5 * Math.sin(t / 200), 0, Math.PI * 2);
+            ctx.strokeStyle = 'rgba(242,194,124,' + (0.85 * a).toFixed(3) + ')'; ctx.stroke();
+          }
+        }
+      }
+      tilt();
+    }
+    function tilt() {
+      if (!avatar || reduce) return;
+      var trx = m.on ? -(m.y / H - 0.5) * 9 : 0, tr = m.on ? (m.x / W - 0.5) * 14 : 0;
+      m.rx = lerp(m.rx, trx, 0.07); m.ry = lerp(m.ry, tr, 0.07);
+      avatar.style.transform = 'rotateX(' + m.rx.toFixed(2) + 'deg) rotateY(' + m.ry.toFixed(2) + 'deg)';
+    }
+    function loop(t) {
+      var dt = Math.min(0.05, (t - last) / 1000); last = t;
+      frame(t, dt);
+      raf = requestAnimationFrame(loop);
+    }
+    function start() { if (running || reduce || !W) return; running = true; last = performance.now(); raf = requestAnimationFrame(loop); }
+    function stop() { running = false; cancelAnimationFrame(raf); }
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (en) {
+        inView = en[0].isIntersecting;
+        if (inView && !document.hidden) start(); else stop();
+      }).observe(hero);
+    }
+    document.addEventListener('visibilitychange', function () { if (!document.hidden && inView) start(); else stop(); });
+
+    hero.addEventListener('pointermove', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      var r = hero.getBoundingClientRect();
+      m.x = e.clientX - r.left; m.y = e.clientY - r.top; m.on = true;
+    });
+    hero.addEventListener('pointerleave', function () { m.on = false; });
+    hero.addEventListener('click', function (e) {
+      if (reduce || !grown || e.target.closest('a, button')) return;
+      spawn(8);
+    });
+
+    var rt = 0;
+    if ('ResizeObserver' in window) new ResizeObserver(function () { clearTimeout(rt); rt = setTimeout(layout, 120); }).observe(hero);
+    else window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(layout, 120); });
+
+    layout();
+    return {
+      layout: layout,
+      grow: function () { if (reduce) { grown = true; paintStatic(); return; } growT0 = performance.now() + 450; start(); }
+    };
+  })();
+
+  /* ------------------------------------------------------------ reticle cursor */
+  (function () {
+    if (!fine || reduce) return;
+    var ring = $('.cursor-ring'), dot = $('.cursor-dot'), label = $('.cursor-label');
+    if (!ring || !dot) return;
+    doc.classList.add('has-cursor');
+    var x = -100, y = -100, rx = -100, ry = -100, shown = false, looping = false;
+    function loop() {
+      rx = lerp(rx, x, 0.2); ry = lerp(ry, y, 0.2);
+      ring.style.transform = 'translate3d(' + rx.toFixed(1) + 'px,' + ry.toFixed(1) + 'px,0)';
+      if (Math.abs(rx - x) > 0.1 || Math.abs(ry - y) > 0.1) requestAnimationFrame(loop); else looping = false;
+    }
+    window.addEventListener('pointermove', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      x = e.clientX; y = e.clientY;
+      if (!shown) { shown = true; rx = x; ry = y; doc.classList.add('cursor-on'); }
+      doc.classList.remove('cursor-off');
+      dot.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0)';
+      if (!looping) { looping = true; requestAnimationFrame(loop); }
+    }, { passive: true });
+    document.addEventListener('mouseleave', function () { doc.classList.add('cursor-off'); });
+    window.addEventListener('blur', function () { doc.classList.add('cursor-off'); });
+    window.addEventListener('pointerdown', function () { doc.classList.add('cursor-down'); });
+    window.addEventListener('pointerup', function () { doc.classList.remove('cursor-down'); });
+    document.addEventListener('pointerover', function (e) {
+      var t = e.target.closest ? e.target.closest('a, button, [data-cursor], input, textarea, .palette-item') : null;
+      if (t && t.matches('input, textarea')) { doc.classList.add('cursor-off'); return; }
+      doc.classList.toggle('cursor-hover', !!t);
+      var text = '';
+      if (t) {
+        if (t.dataset.cursor) text = t.dataset.cursor;
+        else if (t.tagName === 'A' && /^https?:/.test(t.getAttribute('href') || '')) text = host(t.href) + ' ↗';
+      }
+      if (text) label.textContent = text;
+      doc.classList.toggle('cursor-labelled', !!text);
+    });
+  })();
+
+  /* ------------------------------------------------------------ magnetic buttons */
+  if (fine && !reduce) {
+    $$('.magnetic').forEach(function (el) {
+      el.addEventListener('pointermove', function (e) {
+        var r = el.getBoundingClientRect();
+        el.style.setProperty('--bx', ((e.clientX - (r.left + r.width / 2)) * 0.22).toFixed(1) + 'px');
+        el.style.setProperty('--by', ((e.clientY - (r.top + r.height / 2)) * 0.32).toFixed(1) + 'px');
+      });
+      el.addEventListener('pointerleave', function () { el.style.setProperty('--bx', '0px'); el.style.setProperty('--by', '0px'); });
+    });
+  }
+
+  /* ------------------------------------------------------------ heading reveals */
+  if ('IntersectionObserver' in window && !reduce) {
+    var revIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); revIO.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -10% 0px' });
+    $$('.reveal-h').forEach(function (el) { revIO.observe(el); });
+  } else $$('.reveal-h').forEach(function (el) { el.classList.add('in'); });
+
+  /* ------------------------------------------------------------ about trail */
+  var trail = $('.trail'), trailItems = $$('.trail > li[id]');
+  function trailTail() {
+    if (!trail || !trailItems.length) return;
+    var lastLi = trailItems[trailItems.length - 1];
+    trail.style.setProperty('--tail', Math.max(0, lastLi.offsetHeight - 20) + 'px');
+  }
+  function updateTrail() {
+    if (!trail) return;
+    var r = trail.getBoundingClientRect(), vh = window.innerHeight, mark = vh * 0.55;
+    var tail = parseFloat(trail.style.getPropertyValue('--tail')) || 0;
+    var len = Math.max(1, r.height - tail - 16);
+    trail.style.setProperty('--p', clamp((mark - r.top - 16) / len, 0, 1).toFixed(4));
+    var active = -1;
+    trailItems.forEach(function (li, i) { if (li.getBoundingClientRect().top < mark) active = i; });
+    trailItems.forEach(function (li, i) {
+      li.classList.toggle('is-active', i === active);
+      li.classList.toggle('is-past', i < active);
+    });
+    trail.classList.toggle('has-active', active >= 0 && r.bottom > vh * 0.3);
+  }
+
+  /* ------------------------------------------------------------ samples tabs */
+  var tabs = $$('.tab'), panels = $$('.tab-panel'), pill = $('.tab-pill');
+  function movePill() {
+    var t = tabs.filter(function (b) { return b.getAttribute('aria-selected') === 'true'; })[0];
+    if (!t || !pill) return;
+    pill.style.width = t.offsetWidth + 'px';
+    pill.style.transform = 'translateX(' + t.offsetLeft + 'px)';
+  }
+  function animateRows(panel) {
+    var list = $('.rows', panel);
+    if (!list) return;
+    list.removeAttribute('data-pending');
+    if (reduce) return;
+    $$('.row', list).forEach(function (r, i) { r.style.setProperty('--i', i); });
+    list.classList.remove('animate'); void list.offsetWidth; list.classList.add('animate');
+  }
+  function selectTab(i, focus) {
+    tabs.forEach(function (t, k) {
+      var on = k === i;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      panels[k].hidden = !on;
+    });
+    movePill();
+    animateRows(panels[i]);
+    if (focus) tabs[i].focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { if (t.getAttribute('aria-selected') !== 'true') selectTab(i); });
+    t.addEventListener('keydown', function (e) {
+      var n = tabs.length, to = null;
+      if (e.key === 'ArrowRight') to = (i + 1) % n;
+      else if (e.key === 'ArrowLeft') to = (i - 1 + n) % n;
+      else if (e.key === 'Home') to = 0;
+      else if (e.key === 'End') to = n - 1;
+      if (to !== null) { e.preventDefault(); selectTab(to, true); }
+    });
+  });
+  panels.forEach(function (p, k) { if (k > 0) p.hidden = true; });
+  if ('IntersectionObserver' in window && !reduce) {
+    var rowsIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        rowsIO.disconnect();
+        animateRows(panels.filter(function (p) { return !p.hidden; })[0]);
+        $$('.rows[data-pending]').forEach(function (l) { l.removeAttribute('data-pending'); });
+      });
+    }, { rootMargin: '0px 0px -12% 0px' });
+    var firstRows = $('.rows', panels[0]);
+    if (firstRows) rowsIO.observe(firstRows);
+  } else $$('.rows[data-pending]').forEach(function (l) { l.removeAttribute('data-pending'); });
+
+  /* ------------------------------------------------------------ FAQ accordion */
+  $$('.acc-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.acc-item'), open = !item.classList.contains('is-open');
+      item.classList.toggle('is-open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ------------------------------------------------------------ live Belgian clock */
+  var clocks = $$('[data-clock]');
+  if (clocks.length && window.Intl) {
+    var timeFmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Brussels', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
+    var zoneFmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Brussels', timeZoneName: 'short' });
+    var tick = function () {
+      var now = new Date(), zone = '';
+      try { zone = zoneFmt.formatToParts(now).filter(function (p) { return p.type === 'timeZoneName'; })[0].value; } catch (e) { zone = ''; }
+      clocks.forEach(function (c) { c.textContent = timeFmt.format(now) + (zone ? ' ' + zone : ''); });
+    };
+    tick(); setInterval(tick, 1000);
+  }
+
+  /* ------------------------------------------------------------ copy + toast */
+  var toastEl = $('#toast'), toastTimer = 0;
+  function toast(msg) {
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2600);
+  }
+  function copyUser() {
+    var text = 'phylixius';
+    function fallback() {
+      var ta = document.createElement('textarea'), ok = false;
+      ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      ta.remove();
+      toast(ok ? 'Username copied' : 'Your browser blocked copying. My username is phylixius');
+    }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(function () { toast('Username copied'); }, fallback);
+    else fallback();
+  }
+  $$('[data-copy]').forEach(function (b) { b.addEventListener('click', copyUser); });
+
+  /* ------------------------------------------------------------ command palette */
+  var palette = $('#palette'), pInput = $('#palette-input'), pList = $('#palette-list');
+  var INDEX = [], pItems = [], pIndex = 0, lastFocus = null;
+  function buildIndex() {
+    var idx = [];
+    [['Intro', '#intro'], ['About me', '#about'], ['Samples', '#samples'], ['Frequently asked questions', '#faq'], ['How can I contact you?', '#contact']]
+      .forEach(function (s) { idx.push({ group: 'Sections', label: s[0], href: s[1] }); });
+    trailItems.forEach(function (li) { idx.push({ group: 'About me', label: $('h3', li).textContent, href: '#' + li.id }); });
+    panels.forEach(function (panel, k) {
+      $$('.row-link', panel).forEach(function (a) {
+        var d = a.closest('.row').querySelector('.row-desc');
+        idx.push({ group: panel.dataset.label, label: a.textContent.trim(), href: a.href, ext: true, hint: host(a.href), desc: d ? d.textContent : '' });
+      });
+    });
+    idx.push({ group: 'Actions', label: 'Copy Discord username', hint: 'phylixius', run: copyUser });
+    idx.push({ group: 'Actions', label: 'Open Discord profile', href: DISCORD_URL, ext: true, hint: 'discord.com' });
+    return idx;
+  }
+  function selectItem(i, scroll) {
+    pIndex = i;
+    $$('.palette-item', pList).forEach(function (li) { li.setAttribute('aria-selected', li.dataset.i == i ? 'true' : 'false'); });
+    var cur = document.getElementById('pi-' + i);
+    pInput.setAttribute('aria-activedescendant', cur ? cur.id : '');
+    if (cur && scroll) cur.scrollIntoView({ block: 'nearest' });
+  }
+  function renderPalette(q) {
+    var terms = q.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    pItems = INDEX.filter(function (it) {
+      var hay = (it.label + ' ' + it.group + ' ' + (it.hint || '') + ' ' + (it.desc || '')).toLowerCase();
+      return terms.every(function (t) { return hay.indexOf(t) > -1; });
+    });
+    pList.innerHTML = '';
+    if (!pItems.length) {
+      pList.innerHTML = '<li class="palette-empty">No matches for “' + esc(q) + '”. Try the name of a group, game or section.</li>';
+      pInput.setAttribute('aria-activedescendant', '');
+      return;
+    }
+    var g = null;
+    pItems.forEach(function (it, i) {
+      if (it.group !== g) {
+        g = it.group;
+        var h = document.createElement('li');
+        h.className = 'palette-group'; h.setAttribute('role', 'presentation'); h.textContent = g;
+        pList.appendChild(h);
+      }
+      var li = document.createElement('li');
+      li.className = 'palette-item'; li.id = 'pi-' + i; li.dataset.i = i; li.setAttribute('role', 'option');
+      li.innerHTML = '<span>' + esc(it.label) + '</span>' + (it.hint ? '<span class="hint">' + esc(it.hint) + (it.ext ? ' ↗' : '') + '</span>' : '');
+      li.addEventListener('mousemove', function () { if (pIndex !== i) selectItem(i, false); });
+      li.addEventListener('click', function () { runItem(it); });
+      pList.appendChild(li);
+    });
+    selectItem(0, true);
+  }
+  function openPalette() {
+    if (!palette || paletteOpen) return;
+    closeMenu();
+    if (!INDEX.length) INDEX = buildIndex();
+    lastFocus = document.activeElement;
+    paletteOpen = true;
+    palette.hidden = false;
+    doc.classList.add('palette-open');
+    if (lenis) lenis.stop();
+    pInput.value = '';
+    renderPalette('');
+    requestAnimationFrame(function () { pInput.focus(); });
+  }
+  function closePalette() {
+    if (!paletteOpen) return;
+    paletteOpen = false;
+    palette.hidden = true;
+    doc.classList.remove('palette-open');
+    if (lenis) lenis.start();
+    if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+  }
+  function runItem(it) {
+    closePalette();
+    if (it.run) it.run();
+    else if (it.ext) window.open(it.href, '_blank', 'noopener');
+    else setTimeout(function () { scrollToTarget(it.href); }, 40);
+  }
+  if (palette) {
+    $$('[data-palette-open]').forEach(function (b) { b.addEventListener('click', openPalette); });
+    $$('[data-palette-close]').forEach(function (b) { b.addEventListener('click', closePalette); });
+    pInput.addEventListener('input', function () { renderPalette(pInput.value); });
+    pInput.addEventListener('keydown', function (e) {
+      if (!pItems.length && e.key !== 'Escape' && e.key !== 'Tab') return;
+      if (e.key === 'ArrowDown') { e.preventDefault(); selectItem((pIndex + 1) % pItems.length, true); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); selectItem((pIndex - 1 + pItems.length) % pItems.length, true); }
+      else if (e.key === 'Enter') { e.preventDefault(); if (pItems[pIndex]) runItem(pItems[pIndex]); }
+      else if (e.key === 'Tab') { e.preventDefault(); }
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    var t = e.target, typing = t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable);
+    if ((e.key === 'k' || e.key === 'K') && (e.metaKey || e.ctrlKey)) { e.preventDefault(); if (paletteOpen) closePalette(); else openPalette(); return; }
+    if (e.key === '/' && !typing && !paletteOpen) { e.preventDefault(); openPalette(); return; }
+    if (e.key === 'Escape') {
+      if (paletteOpen) closePalette();
+      else if (menuOpen) { closeMenu(); menuBtn.focus(); }
+    }
+  });
+
+  /* ------------------------------------------------------------ fit big type */
+  function fit(el, grow, cap) {
+    var inner = el.firstElementChild;
+    if (!inner) return;
+    el.style.fontSize = '';
+    var cssSize = parseFloat(getComputedStyle(el).fontSize);
+    var avail = el.clientWidth, w = inner.getBoundingClientRect().width;
+    if (!w || !avail) return;
+    var size = cssSize * (avail / w) * 0.995;
+    if (!grow) size = Math.min(size, cssSize);
+    el.style.fontSize = Math.min(size, cap || 380).toFixed(2) + 'px';
+  }
+  var growName = window.matchMedia('(max-width: 860px) and (orientation: portrait)');
+  function fitAll() {
+    $$('[data-fit]').forEach(function (el) { fit(el, growName.matches, growName.matches ? 150 : 380); });
+    $$('.h2').forEach(function (el) {
+      el.style.fontSize = '';
+      if (el.scrollWidth > el.clientWidth + 1) {
+        el.style.fontSize = (parseFloat(getComputedStyle(el).fontSize) * el.clientWidth / el.scrollWidth * 0.98).toFixed(2) + 'px';
+      }
+    });
+    $$('[data-fit-grow]').forEach(function (el) { fit(el, true, 380); });
+  }
+
+  /* ------------------------------------------------------------ layout refresh + intro */
+  function refresh() {
+    fitAll();
+    trailTail();
+    movePill();
+    setActive(activeId);
+    if (heroApi) heroApi.layout();
+    onScroll();
+  }
+  var rz = 0;
+  window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(refresh, 150); });
+
+  var fontsReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+  var started = false;
+  function begin() {
+    if (started) return;
+    started = true;
+    refresh();
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        doc.classList.add('loaded');
+        if (heroApi) heroApi.grow();
+      });
+    });
+  }
+  Promise.race([fontsReady, new Promise(function (r) { setTimeout(r, 1400); })]).then(begin, begin);
+  fontsReady.then(function () { setTimeout(refresh, 50); });
+  refresh();
+});
+</script>
 </body>
-
 </html>
